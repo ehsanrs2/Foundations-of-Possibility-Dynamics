@@ -1,27 +1,25 @@
 # Chapter 10 — A provisional synthesis
 
-**Status: conclusion of a working scientific monograph, not an experimental result.**
+**Status: v0.3 editorial draft, not independently peer reviewed.**
 
-Our starting question asks how systems may acquire, lose, preserve and rebuild practically reachable capabilities. A finite formalism allows construction rules to be represented alongside ordinary actions, resource budgets and deadlines.
+## 10.1 What the evidence supports
 
-The candidate GOG quantity counts newly accessible end goals. The candidate GBR gain instead counts end goals acquiring a first pair of independently vulnerable plans under a chosen shock model. The existing toy scenario illustrates why these differ: a second route may help recover the original goal without creating any new goal.
+We began by asking how bounded systems acquire, lose, preserve and regain operationally attainable capabilities. The research record clarifies why these are distinct problems. Construction can extend individually reachable goals without ensuring joint readiness; static redundancy can fail to predict time-limited recovery; observation limits and evidence quality can alter the assessment.
 
-The central limitations are substantive. Shared dependencies may destroy both paths. Plan feasibility is conditional on time, costs and available components. Existing state-space and network methods may represent exactly the same mechanism. The toy example has been reproduced as software but no ensemble study has yet established incremental predictive value.
+Within a narrow deterministic profile, the mathematics corresponds to ordinary state-space planning and weighted P/T nets. Fixed-policy actual-loss-conditioned restoration can be represented by an augmented stochastic-state monitor. GOG is a descriptive set difference under nested permissions. The historical GBR, scoped R1 and joint R10 readiness are distinct constructs. None of these correspondences establishes a new general law.
 
-Consequently, **neither a general physical law nor a separate scientific discipline has been demonstrated**. The research program should advance through preregistered counterexample-driven comparisons with strong baselines, and remain prepared to publish a negative result. The value of this edition lies in making its scientific commitments auditable.
+## 10.2 What the evidence does not support
 
+The R8 comparison yielded zero incremental predictive gain for R1; C2a yielded a worse expected Brier than raw alone. R11/R12's small readiness-feature gains are not tests of R1. N1 showed information loss in the static feature. GOG-2a adaptive grouping preserved exact outputs but lost to a conventional singleton comparator on the reused suite. The field evidence gate remains blocked despite the real local restart pilot.
 
-## Reviewer verdict and release limitation (v0.3 audit)
+These findings are part of the book, not discarded unsuccessful experiments. They do not constitute a statistical rejection of a preregistered H1. The source review is targeted, not systematic. No independent review, confirmatory H1 sample, independently admitted field H1 label, established causal effect or verified general scientific novelty exists in the current record.
 
-The critical review of Issues #8 and #9 provides two additional reasons to retain **Major Revision** status. (i) Given the complete input system model, an exact deterministic GBR feature is informationally redundant for an unconstrained optimal predictor; potential gains must come from restricted representation/computation or additional input, properly accounted for. (ii) Raw binary GBR can count two labels for **one physical backup mechanism** as two independent exposed plans. Distinctly named implementation rules are not evidence of separate independent fault units.
+## 10.3 Current identity and remaining question
 
-[The novelty audit](../research/novelty-audit-v0.3.md) and [reproducible negative controls](../research/gbr-metric-audit-v0.3.md) narrow rather than settle the theory's scientific claims. **No hypothesis test has established prediction or causation, and Issues #3 and #8–#12 remain open.** Negative results should remain visible in every subsequent edition.
+The proposed identity of Foundations of Possibility Dynamics is a bounded operational analysis framework and an auditable research record. Its educational and integrative value may be useful, but its scholarly originality and practical benefit are not yet established. A possible future question is D06: whether an evidence-admission workflow reduces assessment errors against competent existing practice. It is untested and may be rejected before experimentation. It does not replace H1.
 
-## R1 restriction on scientific claims
+The next decision belongs to independent critical review, not automatic promotion after another software test. Preserve the negative findings, specify the scope and retire unsupported claims if review or prospective comparison warrants it.
 
-[Appendix C](../appendices/C-fault-event-ontology.md) and its small executable negative controls show how to require declared physical fault-event semantics **before** scoring route independence. This is a quality gate and a familiar reliability-modeling principle, not a novel GBR result or a validated ontology. [Appendix D](../appendices/D-predictive-estimands.md) lays out three distinct inferential questions and a tentative risk-set endpoint for future tests. Both appendices reduce ambiguity but leave H1, reviewer Issue #9 and the critical predictive scientific program **OPEN**.
+## 10.4 Editorial disposition
 
-
-## Why a useful answer need not be a new law
-
-The research program investigates changing *operational* options, not newly appearing physical laws. The [explicit research motivation](../research/scientific-motivation-and-boundaries.md) distinguishes an important question from the unproven necessity of a distinct science. [R6](../research/R6-variable-risk-and-exact-baseline.md) adds a standard exact full-model reference, making the central novelty test harder in an appropriate way: if the model already contains every needed observable and unrestricted computation is available, an extra deterministic GBR feature cannot improve optimal prediction. Empirical value, if any, must be shown under fixed data/capacity/compute limits with real or independently validated outcomes.
+The [S3 report](../research/R16U-S3-novelty-disposition.md) records the eight decisions; [historical v0.2](https://github.com/ehsanrs2/Foundations-of-Possibility-Dynamics/tree/6ef13ee91684dc55f0bd1c33fa5e16c7213968a5/book) remains available without alteration at its pinned commit. Version 0.3 is a developer-authored editorial synthesis. Issues #3 and #8–#12 remain open. A book build is not acceptance of its science. The original H1 stays DRAFT_NOT_PREREGISTERED, with zero confirmatory samples and sealed families untouched.
