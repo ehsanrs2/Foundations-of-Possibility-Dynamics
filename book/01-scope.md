@@ -1,48 +1,36 @@
 # Chapter 1 — The problem of changing possibilities
 
-**Status: conceptual synthesis and research proposal; not a discovery claim.**
+**v0.3 editorial draft; not independently peer reviewed.**
 
 ## 1.1 What is a possibility?
 
-The word *possible* refers to different mathematical and philosophical notions. A state may be consistent with physical laws yet unattainable to a particular agent with limited time and resources. A scenario may be reachable but unlikely, valuable but infeasible, or simply unknown to an observer.
+Consider a computing service that can deliver an alarm through a wire. It has components to build an optical alternative, but only one kit and a limited time window. A fault may remove the wire, destroy the kit, or affect power shared by both routes. The question is not whether optical communication is physically possible in the abstract. It is whether this particular system can prepare, preserve or recover its declared service, with its actual resources and information.
 
-We therefore distinguish:
+We distinguish physical admissibility (consistency with a chosen physical theory), operational reachability (attainability within explicit constraints), epistemic possibility (what an observer considers possible) and desirability (an externally specified valuation). This book studies operational reachability. It does not measure all possible physical futures, and the set of representable types is specified before a model is executed.
 
-1. **Physical admissibility:** not excluded by the chosen underlying physical theory.
-2. **Operational reachability:** accessible from a specified state using explicitly allowed transformations, constraints, horizon and resources.
-3. **Epistemic possibility:** entertained by an observer given limited knowledge.
-4. **Desirability:** an external normative evaluation, not implied by reachability.
+## 1.2 Four operational questions
 
-The present book studies **operational** possibility in bounded models. It neither measures the set of all physical futures nor establishes that new physical laws come into existence during innovation.
+| Question | Meaning | Not implied |
+|---|---|---|
+| Creation | A capability or named goal becomes attainable through allowed construction | New physical laws or previously unrepresentable types |
+| Loss | An active capability is removed at a declared event | Every later absent goal was lost |
+| Retention | A previously active goal survives the event | Successful recovery after loss |
+| Restoration | The same lost goal is regained on the executed trajectory by a deadline | Mere terminal possession or an alternate witness history |
 
-## 1.2 Generating and losing capabilities
-
-Acquiring a capability can create new actions, and those actions can change the set of reachable outcomes. Losing a shared component can close several previously accessible paths. Combining tools may restore an interrupted service without making any *new end goal* reachable before the disruption.
-
-The core research question is:
-
-> Under matched initial capabilities and resource constraints, does the structure of *constructible future capabilities* carry independent information about performance after disturbances?
-
-The word *independent* is essential. Network robustness, control theory, viability theory, information-theoretic empowerment, and innovation models already address adjacent parts of this problem [Aubin; Tria et al.; Klyubin et al.].
+Time, resources, action identity, fault exposure and observation history are essential in all four questions. A second route can improve preparedness without adding a new named end goal. Conversely a new reachable goal can be useless or compete for scarce resources.
 
 ## 1.3 What would count as progress?
 
-A useful result would show a rigorously defined metric, a clear operational interpretation, a reproducible predictive improvement over strong baselines, sensitivity analyses, and at least one credible limit or failure case. Progress could equally be a negative result identifying conditions under which generative capability structure adds nothing.
+The original hypothesis sought incremental predictive benefit from constructible backup routes. The development record is now informative: R8 found no incremental gain for the scoped R1 feature; C2a found it worse than the raw comparator; N1 identified its redundancy and temporal information loss in that designed population. These are negative development findings, not rejection of a preregistered hypothesis.
+
+A second track studied the cost of computing newly reachable goals. Exact ordinary planning methods reproduce the results; adaptive grouping did not improve aggregate cost over singleton indexing on the reused suite. This motivates accurate explanatory boundaries rather than a new algorithm claim.
+
+The proposed identity is a bounded operational analysis framework. A possible remaining methodological question concerns whether explicit evidence admission improves recovery assessment against competent existing practice. That question (D06) has not been tested.
 
 ## 1.4 What this work does not claim
 
-This edition does **not** establish a new science, a universal measure of future possibility, a novel theorem about open-ended evolution, or a verified predictive effect. Our toy case checks only internal intelligibility.
+No established scientific discipline, general physical law, open-ended creation theory, independent predictive advantage or causal effect is established. A deterministic feature of a complete input does not add information to an unrestricted predictor. An advantage under restricted computation or learning is a separate empirical claim. Neither a successful software test nor a literature map certifies originality.
 
 ## 1.5 Reader's roadmap
 
-Chapters 2–5 map existing literature, specify a finite-system formalism, define candidate measures, and explain a deliberately small example. The research protocol describes the measurements necessary before treating the conjecture as supported.
-
-
-## 1.6 Critical review: claim narrowed to bounded feature utility
-
-[The reviewer response](../research/novelty-audit-v0.3.md) distinguishes a mere formal re-encoding, which **cannot** establish a new scientific object, from an actual measured finite-computation or finite-data benefit. An exactly computed feature cannot contain information absent from the complete source representation already available to an unrestricted model. Any defendable future contribution is presently a **conditional candidate feature-engineering or computational-compression result**, with explicit equal-information baselines and falsifiers. None has been demonstrated.
-
-
-## 1.7 Why consider this research program at all?
-
-The motivating problem is how a system's **operational ability to construct, preserve and rebuild future capabilities** changes with resources, constraints and faults. This is a coherent question but **does not automatically require a new science**: viability, state-space reachability, fault trees and agent empowerment already address related objects. The program is justified as a *testable comparison*, not a presupposed discovery. The [mission and falsifiability statement](../research/scientific-motivation-and-boundaries.md) enumerates the core questions, ordinary methods that can already answer them and what kind of measurable advantage would count as useful progress.
+Chapters 2–5 explain existing scientific foundations, the precise bounded model, measures and an example. Chapters 6–8 summarize the actual development record, threats and decisions. Chapters 9–10 interpret the evidence. The [S3 assessment](../research/R16U-S3-novelty-disposition.md) records the current internal disposition and independent-review requirements. The [historical v0.2 text](https://github.com/ehsanrs2/Foundations-of-Possibility-Dynamics/tree/6ef13ee91684dc55f0bd1c33fa5e16c7213968a5/book) is preserved at the pre-revision commit.
