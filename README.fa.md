@@ -14,6 +14,12 @@
 
 هنوز مجوز انتشار باز یا اعتبار نهایی نویسندگی انتخاب نشده است؛ این تصمیم را بدون مجوز صاحب اثر جعل نمی‌کنیم.
 
+## بستهٔ داوری مستقل (S5)
+
+[راهنمای داور](research/R16W-S5-review-guide.md) · [مشخصات نسخهٔ ثابت](research/R16W-S5-review-packet.json) · [پیش‌نویس دعوت‌نامهٔ ارسال‌نشده](research/R16W-S5-invitation-draft.md).
+
+بستهٔ ZIP از نسخهٔ ثابت ۰٫۳ ساخته می‌شود و متن HTML، EPUB، کد و مستندات، فرم خالی داوری و فهرست SHA-256 را در بر می‌گیرد. هنوز هیچ داوری دعوت نشده و داوری مستقل انجام نشده است.
+
 ## بازنویسی نسخهٔ ۰٫۳
 
 [متن کتاب](book/index.md) · [گزارش بازنویسی](research/R16V-S4-book-revision.md) · [نسخهٔ تاریخی ۰٫۲](https://github.com/ehsanrs2/Foundations-of-Possibility-Dynamics/tree/6ef13ee91684dc55f0bd1c33fa5e16c7213968a5/book).
