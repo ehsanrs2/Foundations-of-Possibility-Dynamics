@@ -1,0 +1,169 @@
+{
+  "schema": "S2_TARGETED_SOURCE_REGISTER_V1",
+  "date": "2026-11-29",
+  "source_main": "6f2e9ed6cca6a69c90e06fdcdbf228ad8013e087",
+  "classification": "TARGETED_NON_SYSTEMATIC_LITERATURE_MAP",
+  "search_method": "General web search with publisher, institutional and PubMed records; targeted titles and conceptual queries; English only; no exhaustive bibliographic database export or dual screening; counts of all retrieved hits not recorded.",
+  "queries": [
+    "STRIPS Fikes Nilsson 1971 operators preconditions add delete planning artificial intelligence",
+    "planning relevance analysis backward chaining resource planning Hoffmann Nebel FF planning system 2001",
+    "Aubin viability theory viability kernel constraints reachable sets Springer",
+    "Kaelbling Littman Cassandra planning acting partially observable stochastic domains 1998 belief state",
+    "Ruijters Stoelinga fault tree analysis survey 2015 minimal cut sets dynamic repair",
+    "Tria Loreto Servedio Strogatz dynamics correlated novelties 2014 adjacent possible",
+    "Klyubin Polani Nehaniv empowerment universal agent centric measure control 2005",
+    "Petri nets reachability resource tokens Murata 1989 properties analysis applications",
+    "Fox Long PDDL2.1 extension PDDL expressing temporal planning domains numerical resources JAIR 2003",
+    "Hoffmann Nebel FF planning system fast plan generation through heuristic search JAIR 2001",
+    "Aubin viability theory Springer viability kernel constraints 1991",
+    "Bruneau framework quantitatively assess enhance seismic resilience communities 2003 robustness rapidity",
+    "Di Bona higher order novelties 2025 adjacent possible Science advances",
+    "Loreto Servedio Tria The Science of the New Oxford University Press 2026",
+    "Luo failure recovery interdependent hypergraphs 2025",
+    "planning goal decomposition causal graph factored planning Brafman Domshlak 2006",
+    "site:link.springer.com/book Aubin Viability Theory 2009",
+    "site:nature.com/articles/s41467-024-55115-y dynamics higher-order novelties",
+    "Ruijters Stoelinga 2015 fault tree analysis survey research university Twente publication",
+    "Brafman Domshlak factored planning how when when not AAAI 2006 abstract",
+    "empowerment Klyubin Polani Nehaniv 2005 channel capacity action perception abstract",
+    "autocatalytic sets RAF Hordijk Steel 2004 detecting autocatalytic self sustaining sets chemical reaction systems",
+    "planning goal agenda Koehler Hoffmann goal ordering 2000 JAIR"
+  ],
+  "selection": "Purposive selection of directly relevant foundational or review work, and recent novelty/recovery work; one canonical record per work, alternatives for access failures. No claim of comprehensive screening.",
+  "sources": [
+    {
+      "id": "L01",
+      "authors": "Fikes & Nilsson",
+      "year": 1971,
+      "title": "STRIPS: A New Approach to the Application of Theorem Proving to Problem Solving",
+      "url": "https://www.sciencedirect.com/science/article/pii/0004370271900105",
+      "access": "INDEXED_PUBLISHER_ABSTRACT_OPEN_403",
+      "relevance": "Action operators and goal-directed planning"
+    },
+    {
+      "id": "L02",
+      "authors": "Fox & Long",
+      "year": 2003,
+      "title": "PDDL2.1: An Extension to PDDL for Expressing Temporal Planning Domains",
+      "url": "https://www.cs.cmu.edu/afs/cs/project/jair/pub/volume20/fox03a-html/JAIRpddl.html",
+      "access": "AUTHOR_ARTICLE_HTML_ABSTRACT_AND_CONTENTS",
+      "relevance": "Temporal and numeric resource planning"
+    },
+    {
+      "id": "L03",
+      "authors": "Brafman & Domshlak",
+      "year": 2006,
+      "title": "Factored Planning: How, When, and When Not",
+      "url": "https://cris.bgu.ac.il/en/publications/factored-planning-how-when-and-when-not-23/",
+      "access": "INDEXED_INSTITUTIONAL_ABSTRACT_OPEN_FAILED",
+      "relevance": "Causal graph and decomposition"
+    },
+    {
+      "id": "L04",
+      "authors": "Aubin",
+      "year": 2009,
+      "title": "Viability Theory (reprint)",
+      "url": "https://link.springer.com/book/10.1007/978-0-8176-4910-4",
+      "access": "PUBLISHER_DESCRIPTION_AND_CONTENTS",
+      "relevance": "State constraints, viability and invariance"
+    },
+    {
+      "id": "L05",
+      "authors": "Kaelbling, Littman & Cassandra",
+      "year": 1998,
+      "title": "Planning and acting in partially observable stochastic domains",
+      "url": "https://www.sciencedirect.com/science/article/pii/S000437029800023X",
+      "access": "INDEXED_JOURNAL_ABSTRACT_OPEN_403_AND_1996_AUTHOR_REPORT_ABSTRACT",
+      "relevance": "POMDP and finite-memory control"
+    },
+    {
+      "id": "L06",
+      "authors": "Ruijters & Stoelinga",
+      "year": 2015,
+      "title": "Fault tree analysis: A survey of the state-of-the-art in modeling, analysis and tools",
+      "url": "https://research.utwente.nl/en/publications/fault-tree-analysis-a-survey-of-the-state-of-the-art-in-modeling-/",
+      "access": "INSTITUTIONAL_ABSTRACT_AND_METADATA",
+      "relevance": "Dynamic repairable trees, cut sets and common causes"
+    },
+    {
+      "id": "L07",
+      "authors": "Bruneau et al.",
+      "year": 2003,
+      "title": "A Framework to Quantitatively Assess and Enhance the Seismic Resilience of Communities",
+      "url": "https://researchconnect.suny.edu/en/publications/a-framework-to-quantitatively-assess-and-enhance-the-seismic-resi/",
+      "access": "INDEXED_INSTITUTIONAL_ABSTRACT",
+      "relevance": "Robustness, redundancy, resourcefulness, rapidity"
+    },
+    {
+      "id": "L08",
+      "authors": "Tria, Loreto, Servedio & Strogatz",
+      "year": 2014,
+      "title": "The dynamics of correlated novelties",
+      "url": "https://www.nature.com/articles/srep05890",
+      "access": "PUBLISHER_HTML_ARTICLE_EXCERPTS",
+      "relevance": "Triggered expansion of adjacent possible"
+    },
+    {
+      "id": "L09",
+      "authors": "Di Bona et al.",
+      "year": 2025,
+      "title": "The dynamics of higher-order novelties",
+      "url": "https://www.nature.com/articles/s41467-024-55115-y",
+      "access": "PUBLISHER_HTML_ARTICLE_EXCERPTS",
+      "relevance": "First-occurrence combinations and network exploration"
+    },
+    {
+      "id": "L10",
+      "authors": "Loreto, Servedio & Tria",
+      "year": 2026,
+      "title": "The Science of the New",
+      "url": "https://academic.oup.com/book/62405",
+      "access": "PUBLISHER_ABSTRACT_AND_CONTENTS",
+      "relevance": "Quantitative novelty and innovation synthesis"
+    },
+    {
+      "id": "L11",
+      "authors": "Klyubin, Polani & Nehaniv",
+      "year": 2005,
+      "title": "All Else Being Equal Be Empowered",
+      "url": "https://researchprofiles.herts.ac.uk/en/publications/all-else-being-equal-be-empowered/",
+      "access": "INSTITUTIONAL_ABSTRACT_AND_METADATA",
+      "relevance": "Action-channel capacity"
+    },
+    {
+      "id": "L12",
+      "authors": "Luo, Liu, Li & Wang",
+      "year": 2025,
+      "title": "Resilience of interdependent hypergraphs in failure–recovery spreading process",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0378437125004406",
+      "access": "INDEXED_PUBLISHER_ABSTRACT_OPEN_403",
+      "relevance": "Failure–recovery dynamics in hypergraphs"
+    },
+    {
+      "id": "L13",
+      "authors": "Hordijk & Steel",
+      "year": 2004,
+      "title": "Detecting autocatalytic, self-sustaining sets in chemical reaction systems",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15038982/",
+      "access": "INDEXED_PUBMED_ABSTRACT_OPEN_CAPTCHA",
+      "relevance": "Food-generated autocatalytic reaction systems"
+    }
+  ],
+  "additional_access": [
+    {
+      "id": "L05",
+      "url": "https://cs.brown.edu/research/pubs/techreports/reports/CS-96-08.html",
+      "note": "1996 technical-report abstract; not the 1998 journal full text"
+    }
+  ],
+  "deferred": [
+    "Petri-net encoding and reachability: search yielded secondary metadata, no primary technical analysis",
+    "FF heuristic and goal agenda: retrieved leads, not analyzed",
+    "Formal PDDL/POMDP external implementation benchmarks",
+    "Real options, evolvability, causal estimands, probabilistic model checking; additional search required"
+  ],
+  "systematic_review_completed": false,
+  "independent_review_completed": false,
+  "H1_confirmatory_samples": 0,
+  "sealed_families_accessed": false
+}
