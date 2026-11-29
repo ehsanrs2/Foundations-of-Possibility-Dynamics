@@ -1,0 +1,47 @@
+{
+  "schema": "R16V_S4_EDITORIAL_REVISION_V1",
+  "as_of": "2026-11-29",
+  "version": "0.3",
+  "status": "UNREVIEWED_EDITORIAL_DRAFT",
+  "historical_book": {
+    "version": "0.2",
+    "commit": "6ef13ee91684dc55f0bd1c33fa5e16c7213968a5",
+    "url": "https://github.com/ehsanrs2/Foundations-of-Possibility-Dynamics/tree/6ef13ee91684dc55f0bd1c33fa5e16c7213968a5/book",
+    "blobs": {
+      "book/01-scope.md": "7b2d976edf49ce2dac368c8d96b1e2fbbdb8a815",
+      "book/02-prior-work.md": "941397c17726e67e3fc7beef013a994de620d99a",
+      "book/03-formal-foundations.md": "6018e8e20c83637f0fac6b087d918a61ed285795",
+      "book/04-measures.md": "05317f5063f8233cb69be9ea0a0bc6488536bf7a",
+      "book/05-toy-case.md": "8d9f68afff6340e67d6e0c741ffa86f608905e09",
+      "book/06-experimental-design.md": "d0fb1857a054c4674bea0a9ccbc40eb028e40009",
+      "book/07-validity-threats.md": "d6b961f6c127dcb9e132af0d9dee7e0bf9a30d9f",
+      "book/08-research-agenda.md": "e3bac96d129702c7b3823783b1de446e7795f91c",
+      "book/09-interpretation.md": "834567537d78b9d18490eeeafc35dd2b00e6b541",
+      "book/10-conclusion.md": "88c4782d5a13c2bceb7442cff7067bd6c93d0954",
+      "book/index.md": "04cf3c83210c9e093f171dca6f6b98ea72085bcb"
+    }
+  },
+  "S3": "R16U-S3-disposition.json",
+  "H1": {
+    "feature": "R1_scoped_pair_pre_fault",
+    "status": "DRAFT_NOT_PREREGISTERED",
+    "confirmatory_samples": 0,
+    "field_labels": 0,
+    "sealed_families_accessed": false
+  },
+  "open_issues": [
+    3,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "independent_review_completed": false,
+  "systematic_review_completed": false,
+  "scientific_novelty_established": false,
+  "new_scientific_experiments": 0,
+  "external_solver_executed": false,
+  "revision": "All ten chapters rewritten as a concise reader-facing synthesis; detailed historical sections preserved at pinned commit and in research records. Some legacy section anchors in older research links may no longer correspond to current chapter headings; consult historical snapshot.",
+  "next": "INDEPENDENT_REVIEW_PENDING"
+}
