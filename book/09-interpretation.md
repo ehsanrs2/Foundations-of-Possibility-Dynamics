@@ -1,15 +1,25 @@
 # Chapter 9 — The ontological and epistemic boundaries
 
-**Status: philosophical interpretation; distinct from empirical findings.**
+**Status: interpretation of scoped results; not empirical proof.**
 
-A state that is not forbidden by basic physics is not necessarily reachable from current conditions. A future that an observer has never imagined is not automatically physically new. A resource-bounded actor's feasible actions define yet another meaning of possibility.
+## 9.1 What changes when a capability is created?
 
-In this book, operational possibility is indexed to the chosen rules, initial state, cost budget and time horizon. It must never be silently equated with the universe of physically possible events.
+An action may change which capabilities are held and which registered goals can be reached. This is a change relative to a particular system state and permission set. It need not change the underlying physical laws or even the model's set of representable types. Our formalism expresses the former within ordinary finite transition systems. It does not formalize unprecedented concepts outside the chosen universe.
 
-Novel combinations can be novel **relative to a history** while remaining representable in the initial model's grammar. Claims about ontically new possibilities would require a separate testable distinction, rather than merely a larger list of constructed capabilities.
+## 9.2 The difference between possibility and value
 
-More options also do not imply better welfare. Reachable harmful states and dangerous capabilities are still options. Utility, ethics and safety constraints must be introduced explicitly.
+Two separately attainable goals may compete for the same resource. Two disjoint modeled route supports may not be jointly prepared. A new named goal may confer zero utility. A system with more reachable options may still use a bad policy, or be unable to observe the fault in time. Opportunity, performance, safety and desirability require different questions.
 
-A correlation between a pre-shock measure and a later recovery outcome does not demonstrate that interventions which increase that measure cause improved resilience. Causal claims require intervention designs and assumptions.
+## 9.3 The difference between loss and recovery
 
-Scientific status must be earned through transparent boundaries, comparative results and independent replication, rather than by declaring a compelling label to be a new academic field.
+A protected goal never lost is not an example of successful strict restoration. A terminal goal may be retained, reached for the first time, or recovered. These cases are operationally distinct. Under a construction intervention the population at risk can change; a conditional success fraction alone cannot measure overall resilience or causal effect. Chapter 5's example shows that prevention can lower the conditional fraction without harming the always-loss group.
+
+## 9.4 The epistemic boundary of an assessment
+
+The physical system, controller observations and assessor evidence are distinct. A mathematical simulation may reveal exact latent truth; real records may omit identity or follow-up. Neither a hash nor an observer label establishes independent evidence. Missingness is a property of the assessment, not automatically a property of system capability. A useful assessment framework would preserve that distinction.
+
+## 9.5 What the negative results mean
+
+R1 failed to demonstrate incremental prediction in the development comparisons. Adaptive goal grouping failed to demonstrate aggregate computational superiority over ordinary singleton indexing in the reused suite. These constrain the claims, not all conceivable models. They do not prove that every summary or decomposition must fail. A new claim would need its own prospective evidence.
+
+The appropriate interpretation is provisional integration of existing concepts, not a discovered general science. Whether that integration offers distinct explanatory or practical value remains open. See [S3](../research/R16U-S3-novelty-disposition.md).

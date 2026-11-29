@@ -1,28 +1,34 @@
 # Foundations of Possibility Dynamics
 
-**Working scientific monograph v0.2 (26 October 2026)** — an open research record, **not an established scientific discipline or empirically validated general theory**.
+**Working scientific monograph v0.3 (29 November 2026), unreviewed editorial draft** — an open research record, **not an established scientific discipline or empirically validated general theory**.
 
 [Read the 10 chapters](book/index.md) · [Persian guide](README.fa.md) · [Research protocol](research/protocol.md) · [Claims ledger](research/claims.md) · [Technical review](research/scientific-review-v0.2.md)
 
 ## Aim
 
-Study how bounded systems generate, lose and rebuild *operationally reachable* capabilities under resource and time constraints. Test whether constructible backup routes predict disturbance recovery above established network redundancy, reachability, viability and empowerment measures.
+Study how bounded systems generate, lose and rebuild *operationally reachable* capabilities under resource and time constraints. The historical predictive and adaptive-grouping candidates are paused after negative development comparisons. The current book synthesizes established methods, scoped results, limitations and open questions.
+
+## Version 0.3 revision
+
+[Current book](book/index.md) · [Revision record](research/R16V-S4-book-revision.md) · [Pinned historical v0.2](https://github.com/ehsanrs2/Foundations-of-Possibility-Dynamics/tree/6ef13ee91684dc55f0bd1c33fa5e16c7213968a5/book).
+
+The ten chapters have been rewritten around the bounded operational framework, established comparators and actual development findings. No independent review or new confirmatory experiment is claimed.
 
 ## Current research synthesis (28 November 2026)
 
 [Read S1: bounded operational possibility](research/R16R-S1-scientific-synthesis.md) · [Current review status](research/R16R-S1-status.json).
 
-The project now has a substantial bounded software and development research record. R8 and C2a did not demonstrate incremental predictive benefit for the primary R1 feature; N1 proposes pausing its confirmatory preparation. GOG is descriptive under a fixed ontology, and GOG-2a adaptive grouping did not outperform ordinary goal-wise indexing on the reused developer suite. The local process pilot is not independent field evidence. H1 remains unregistered, with zero confirmatory samples and zero independently admitted field labels. S1 is an author/developer synthesis, not independent review or a completed literature search. The historical monograph remains v0.2 pending reviewed revision.
+The project now has a substantial bounded software and development research record. R8 and C2a did not demonstrate incremental predictive benefit for the primary R1 feature; N1 proposes pausing its confirmatory preparation. GOG is descriptive under a fixed ontology, and GOG-2a adaptive grouping did not outperform ordinary goal-wise indexing on the reused developer suite. The local process pilot is not independent field evidence. H1 remains unregistered, with zero confirmatory samples and zero independently admitted field labels. S1 is an author/developer synthesis, not independent review or a completed literature search. The historical v0.2 monograph is preserved at the pre-revision commit; v0.3 is an unreviewed editorial revision.
 
 ## S3 novelty disposition (29 November 2026)
 
 [Scientific decision and review packet](research/R16U-S3-novelty-disposition.md) · [Decision ledger](research/R16U-S3-disposition.json) · [Blank independent reviewer response](research/R16U-S3-review-response-template.md).
 
-The developer assessment proposes retaining this work as a bounded operational analysis framework rather than an independent new science. The targeted literature map (20 distinct records, not all full-text reviewed) and negative development comparisons do not support claims of R1 predictive or adaptive GOG algorithmic superiority. An untested methodological question about auditable loss/regain evidence remains available for external scrutiny, not as a substitute for H1. Independent review is pending; the historical v0.2 book is unchanged.
+The developer assessment proposes retaining this work as a bounded operational analysis framework rather than an independent new science. The targeted literature map (20 distinct records, not all full-text reviewed) and negative development comparisons do not support claims of R1 predictive or adaptive GOG algorithmic superiority. An untested methodological question about auditable loss/regain evidence remains available for external scrutiny, not as a substitute for H1. Independent review is pending; v0.2 remains archived and v0.3 is explicitly an unreviewed editorial draft.
 
 ## Present scientific status
 
-The book contains finite-system definitions, candidate GOG and GBR gain measures, a hand-designed illustrative communication scenario and a detailed prospective experimental protocol. **No ensemble validation, cross-domain tests or general physical law has been established.** Known augmented state-space methods may describe the same phenomena.
+The book contains finite-system definitions, descriptive GOG, historical GBR/R1 and R10 distinctions, an illustrative example, measured development comparisons, negative findings and explicit review gates. **No ensemble validation, cross-domain tests or general physical law has been established.** Known augmented state-space methods may describe the same phenomena.
 
 ## Reproduce and build
 
