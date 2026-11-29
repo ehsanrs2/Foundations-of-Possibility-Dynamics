@@ -18,8 +18,30 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Manuscript integrity
         run: python scripts/check_book.py
-      - name: Install Pandoc
-        run: sudo apt-get update && sudo apt-get install -y pandoc
+      # Official upstream Linux binary; avoid distro mirror availability.
+      # SHA-256 from the jgm/pandoc 3.14 release asset metadata.
+      - name: Install pinned Pandoc
+        shell: bash
+        env:
+          PANDOC_VERSION: "3.14"
+          PANDOC_SHA256: "c5f4720cdefb3f7bdc5d07202ef579feef0d1370773c873804dd8fdaa8c4f1b8"
+        run: |
+          set -euo pipefail
+          test "$(uname -m)" = x86_64
+          archive="pandoc-${PANDOC_VERSION}-linux-amd64.tar.gz"
+          tmp="$(mktemp -d)"
+          trap 'rm -rf "$tmp"' EXIT
+          curl --fail --location --silent --show-error \
+            --retry 5 --retry-all-errors --retry-max-time 240 \
+            --connect-timeout 15 --max-time 120 \
+            --output "$tmp/$archive" \
+            "https://github.com/jgm/pandoc/releases/download/${PANDOC_VERSION}/$archive"
+          printf '%s  %s\n' "$PANDOC_SHA256" "$tmp/$archive" | sha256sum --check
+          install_dir="$RUNNER_TEMP/pandoc-$PANDOC_VERSION"
+          mkdir -p "$install_dir"
+          tar -xzf "$tmp/$archive" --strip-components=1 -C "$install_dir"
+          "$install_dir/bin/pandoc" --version
+          echo "$install_dir/bin" >> "$GITHUB_PATH"
       - name: Build readable artifacts
         run: bash scripts/build_book.sh
       - name: Upload HTML and EPUB
