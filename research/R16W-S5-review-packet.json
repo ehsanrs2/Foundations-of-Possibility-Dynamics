@@ -1,0 +1,45 @@
+{
+  "schema": "R16W_S5_REVIEW_PACKET_V1",
+  "as_of": "2026-11-29",
+  "reviewed_commit": "595ae3cb8d53ac51edb2c9219168cff813e5321e",
+  "reviewed_version": "0.3",
+  "classification": "UNREVIEWED_EDITORIAL_DRAFT",
+  "book_ci": {
+    "run_id": 46250195343,
+    "conclusion": "success",
+    "artifact_id": 15305267539,
+    "artifact_name": "possibility-dynamics-book",
+    "archive_digest": "sha256:59f13fe4804e141491477de7ed76861583453db6ec367ebcfca5c46441448e50",
+    "expires_at": "2027-02-27T10:00:58Z"
+  },
+  "source_scope": "Git-tracked source tree at reviewed_commit; no extra untracked local data or generated results. Package build executes manuscript checker and Pandoc only, not scientific tests or experiments.",
+  "pandoc_version": "3.14",
+  "reviewer_invited": false,
+  "independent_review_completed": false,
+  "scientific_novelty_established": false,
+  "H1": {
+    "feature": "R1_scoped_pair_pre_fault",
+    "status": "DRAFT_NOT_PREREGISTERED",
+    "confirmatory_samples": 0,
+    "field_labels": 0,
+    "sealed_families_accessed": false
+  },
+  "open_issues": [
+    3,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "decision_ids": [
+    "D01",
+    "D02",
+    "D03",
+    "D04",
+    "D05",
+    "D06",
+    "D07",
+    "D08"
+  ]
+}
