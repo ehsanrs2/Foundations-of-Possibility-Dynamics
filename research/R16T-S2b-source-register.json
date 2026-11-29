@@ -1,0 +1,126 @@
+{
+  "schema": "S2B_FORMAL_PRIOR_ART_REGISTER_V1",
+  "date": "2026-11-29",
+  "source_main": "03798a28065509f9501d163f4df9ee2c59d36f51",
+  "classification": "TARGETED_NON_SYSTEMATIC_TECHNICAL_FOLLOWUP",
+  "predecessor": "R16S-S2-source-register.json",
+  "queries": [
+    "Murata Petri nets properties analysis applications 1989 incidence enabling firing marking reachability pdf",
+    "Baier Katoen probabilistic model checking PCTL reachability conditional probability reward path property PRISM manual",
+    "conditional probabilities probabilistic model checking Baier Klein Klüppelholz Märcker 2014 conditioning",
+    "real options investment under uncertainty Dixit Pindyck option to invest irreversible uncertainty Princeton",
+    "evolvability Wagner Altenberg complex adaptations evolution evolvability 1996 genotype phenotype variation",
+    "resilience engineering recovery loss of functionality time Bruneau 2003 resilience triangle quantitative",
+    "Hernan Robins causal inference what if conditioning post treatment selection bias principal stratification truncation by death Frangakis Rubin",
+    "PRISM model checker Kwiatkowska Norman Parker 2011 probabilistic verification reachability",
+    "Lifeline resilience recovery function Bruneau 2003 loss functionality Q t integral resilience",
+    "network resilience recovery after disruption probability restoration time Markov reward models performability Meyer 1980 repairable systems",
+    "conditional probabilities Markovian models efficiently Baier Klein Klüppelholz Märcker pdf TACAS 2014",
+    "Baier Klein Klüppelholz Märcker computing conditional probabilities Markovian models efficiently 2014",
+    "Murata Petri nets properties analysis applications 1989 enabling firing complementary places",
+    "Frangakis Rubin 2002 principal stratification causal inference posttreatment variable",
+    "Logothetis Trivedi 1997 effect detection restoration times error recovery communication networks"
+  ],
+  "sources": [
+    {
+      "id": "L14",
+      "authors": "Murata",
+      "year": "1989",
+      "title": "Petri nets: Properties, analysis and applications",
+      "url": "https://www-dssz.informatik.tu-cottbus.de/publications/materials/Murata_1989_pn_survey.pdf",
+      "access": "INDEXED_TECHNICAL_TEXT_AND_PREVIOUS_SESSION_TEXT; REOPEN_502; PAGE_IMAGE_UNAVAILABLE",
+      "relevance": "Enabling, weighted firing, complementary places"
+    },
+    {
+      "id": "L15",
+      "authors": "PRISM project",
+      "year": "undated",
+      "title": "Property Specification: Syntax And Semantics",
+      "url": "https://www.prismmodelchecker.org/manual/PropertySpecification/SyntaxAndSemantics",
+      "access": "OFFICIAL_HTML_EXAMPLES",
+      "relevance": "Reachability and conditional probability ratios"
+    },
+    {
+      "id": "L16",
+      "authors": "Baier, Klein, Klüppelholz & Märcker",
+      "year": "2014",
+      "title": "Computing Conditional Probabilities in Markovian Models Efficiently",
+      "url": "https://wwwtcs.inf.tu-dresden.de/ALGI/PUB/TACAS14/conditional-tacas14-extended.pdf",
+      "access": "EXTENDED_VERSION_TEXT_ABSTRACT_INTRO_SECTION_4; SCREENSHOT_CACHE_MISS",
+      "relevance": "Conditional reachability in Markov chains and MDPs"
+    },
+    {
+      "id": "L17",
+      "authors": "Dixit & Pindyck",
+      "year": "1994",
+      "title": "Investment under Uncertainty",
+      "url": "https://press.princeton.edu/books/ebook/9781400830176/investment-under-uncertainty-pdf",
+      "access": "PUBLISHER_BOOK_RECORD_ONLY; NO_CHAPTER_REVIEW",
+      "relevance": "Real options and investment decisions"
+    },
+    {
+      "id": "L18",
+      "authors": "Wagner & Altenberg",
+      "year": "1996",
+      "title": "Complex Adaptations and the Evolution of Evolvability",
+      "url": "https://arep.med.harvard.edu/pdf/Wagner96.pdf",
+      "access": "FIRST_ARTICLE_PAGE_VISUALLY_VERIFIED; ABSTRACT_READ",
+      "relevance": "Genotype-phenotype representation and variability"
+    },
+    {
+      "id": "L19",
+      "authors": "Frangakis & Rubin",
+      "year": "2002",
+      "title": "Principal Stratification in Causal Inference",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11890317/",
+      "access": "INDEXED_PUBLISHER_AND_PUBMED_ABSTRACT; PDF_403; PMC_CAPTCHA",
+      "relevance": "Post-treatment conditioning and causal estimands"
+    },
+    {
+      "id": "L20",
+      "authors": "Logothetis & Trivedi",
+      "year": "1997",
+      "title": "The Effect of Detection and Restoration Times for Error Recovery in Communication Networks",
+      "url": "https://research.ibm.com/publications/the-effect-of-detection-and-restoration-times-for-error-recovery-in-communication-networks",
+      "access": "INSTITUTIONAL_ABSTRACT_READ",
+      "relevance": "Markov regenerative reward models of failure, detection and restoration"
+    },
+    {
+      "id": "L07",
+      "authors": "Bruneau et al.",
+      "year": "2003",
+      "title": "A Framework to Quantitatively Assess and Enhance the Seismic Resilience of Communities",
+      "url": "https://journals.sagepub.com/doi/abs/10.1193/1.1623497",
+      "access": "PUBLISHER_ABSTRACT_READ; FULL_TEXT_RESTRICTED",
+      "relevance": "Revisited S2a record, failure likelihood, consequences and recovery time"
+    }
+  ],
+  "additional_access": [
+    {
+      "id": "L16",
+      "url": "https://fis.tu-dresden.de/portal/en/publications/computing-conditional-probabilities-in-markovian-models-efficiently%28f897783c-4eb8-4b7c-9234-585162b70b57%29.html"
+    },
+    {
+      "id": "L19",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.0006-341X.2002.00021.x"
+    },
+    {
+      "id": "L20",
+      "url": "https://scholars.duke.edu/publication/687951",
+      "note": "indexed abstract; direct reopening failed"
+    }
+  ],
+  "deferred": [
+    "Full-text chapter and theorem review of real options, dynamic reliability and the 2026 Science of the New",
+    "2017 PRISM conditional-probability implementation and energy-utility resilience work identified as leads, not analyzed",
+    "Complete bibliographic search, systematic screening and independent verification",
+    "External Petri-net and PRISM solver execution; no empirical test here"
+  ],
+  "new_records": 7,
+  "revisited_records": 1,
+  "systematic_review_completed": false,
+  "independent_review_completed": false,
+  "external_solver_executed": false,
+  "H1_confirmatory_samples": 0,
+  "sealed_families_accessed": false
+}
