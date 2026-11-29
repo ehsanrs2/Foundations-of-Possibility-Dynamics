@@ -14,6 +14,12 @@ Study how bounded systems generate, lose and rebuild *operationally reachable* c
 
 The project now has a substantial bounded software and development research record. R8 and C2a did not demonstrate incremental predictive benefit for the primary R1 feature; N1 proposes pausing its confirmatory preparation. GOG is descriptive under a fixed ontology, and GOG-2a adaptive grouping did not outperform ordinary goal-wise indexing on the reused developer suite. The local process pilot is not independent field evidence. H1 remains unregistered, with zero confirmatory samples and zero independently admitted field labels. S1 is an author/developer synthesis, not independent review or a completed literature search. The historical monograph remains v0.2 pending reviewed revision.
 
+## S3 novelty disposition (29 November 2026)
+
+[Scientific decision and review packet](research/R16U-S3-novelty-disposition.md) · [Decision ledger](research/R16U-S3-disposition.json) · [Blank independent reviewer response](research/R16U-S3-review-response-template.md).
+
+The developer assessment proposes retaining this work as a bounded operational analysis framework rather than an independent new science. The targeted literature map (20 distinct records, not all full-text reviewed) and negative development comparisons do not support claims of R1 predictive or adaptive GOG algorithmic superiority. An untested methodological question about auditable loss/regain evidence remains available for external scrutiny, not as a substitute for H1. Independent review is pending; the historical v0.2 book is unchanged.
+
 ## Present scientific status
 
 The book contains finite-system definitions, candidate GOG and GBR gain measures, a hand-designed illustrative communication scenario and a detailed prospective experimental protocol. **No ensemble validation, cross-domain tests or general physical law has been established.** Known augmented state-space methods may describe the same phenomena.
