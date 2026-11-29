@@ -1,0 +1,68 @@
+# R16-S / S2a — Targeted comparison with existing science
+
+**29 November 2026.** Source main 6f2e9ed6cca6a69c90e06fdcdbf228ad8013e087. Author/developer review, not independent review or a completed systematic literature review.
+
+## 1. Method and limits
+
+The [source register](R16S-S2-source-register.json) records the actual English-language web queries, 13 selected works, retrieved access levels and deferred areas. Selection was purposive: influential foundational work, relevant surveys and recent work on novelty and failure-recovery. Publisher/institutional abstracts and accessible HTML excerpts were examined; some direct retrievals failed. No full-text proof extraction is claimed from abstracts, and book contents are not full-book review. No database-complete search, exhaustive screening counts, duplicate screening, bibliometric inference or absence-of-prior-art proof. This is S2a, an evidence-based first pass; a fuller S2b is necessary for any strong novelty claim. Publication years refer to the cited works, not index crawl dates.
+
+## 2. Definition-to-definition correspondence
+
+The comparisons below are our analytical mappings from [S1](R16R-S1-scientific-synthesis.md), informed by the indicated sources. They are not claims that the cited papers discuss GOG or R1 by name.
+
+| Source and verified scope | Correspondence to current project | Difference / remaining work |
+|---|---|---|
+| L01 [Fikes & Nilsson (1971), STRIPS](https://www.sciencedirect.com/science/article/pii/0004370271900105); indexed abstract | Actions transform world models to attain goals. The construction flag partitions an ordinary action catalog. | Not a new state-transition primitive; prove scoped encoding below. |
+| L02 [Fox & Long (2003), PDDL2.1](https://www.cs.cmu.edu/afs/cs/project/jair/pub/volume20/fox03a-html/JAIRpddl.html); HTML abstract and contents | Numeric resources, temporal actions, plan semantics. | G2 unit-time bounded stock is narrower; actual planner benchmark not performed. |
+| L03 [Brafman & Domshlak (2006), Factored Planning](https://cris.bgu.ac.il/en/publications/factored-planning-how-when-and-when-not-23/); indexed abstract | Dependency structure and decomposition already studied in planning. | Do not identify GOG-2a with their exact algorithm or claim comparative superiority without reading and benchmarking it. |
+| L04 [Aubin (2009 reprint), Viability Theory](https://link.springer.com/book/10.1007/978-0-8176-4910-4); description and contents | Admissibility and state constraints in dynamics. | Viability over a trajectory is different from attaining a goal by a deadline; project does not compute general viability kernels. |
+| L05 [Kaelbling, Littman & Cassandra (1998), Planning and acting in partially observable stochastic domains](https://www.sciencedirect.com/science/article/pii/S000437029800023X); indexed journal abstract and [1996 author-report abstract](https://cs.brown.edu/research/pubs/techreports/reports/CS-96-08.html) | Hidden state, stochastic transitions and observation-restricted control. | B4–B6 are restricted history tasks; strict loss conditioning requires a trajectory monitor, not merely terminal utility. |
+| L06 [Ruijters & Stoelinga (2015), Fault tree analysis survey](https://research.utwente.nl/en/publications/fault-tree-analysis-a-survey-of-the-state-of-the-art-in-modeling-/); institutional abstract | Cut sets, common causes, dynamic and repairable fault trees. | R1 uses declared event supports and separate feasible plans; cannot infer physical independence or repair probability from a cut alone. |
+| L07 [Bruneau et al. (2003), seismic resilience framework](https://researchconnect.suny.edu/en/publications/a-framework-to-quantitatively-assess-and-enhance-the-seismic-resi/); indexed institutional abstract | Robustness, redundancy, resourcefulness and rapidity were integrated in resilience assessment long before this project. | S1 distinguishes actual loss and same-goal reacquisition rather than a general resilience score. No superiority established. |
+| L08 [Tria et al. (2014), correlated novelties](https://www.nature.com/articles/srep05890); HTML excerpts | Triggered expansion of possibilities and quantitative novelty patterns. | GOG compares permitted actions in a fixed represented goal universe; it is not discovery of new types. |
+| L09 [Di Bona et al. (2025), higher-order novelties](https://www.nature.com/articles/s41467-024-55115-y); HTML excerpts | Novel combinations, exploration and evolving networks. | First-occurrence combination statistics differ from bounded attainability; neither is a priority claim for GOG. |
+| L10 [Loreto, Servedio & Tria (2026), The Science of the New](https://academic.oup.com/book/62405); book abstract and contents | A quantitative synthesis of innovation and adjacent possible across domains already exists. | No claim to be the first science of new possibilities; full chapter comparison remains open. |
+| L11 [Klyubin, Polani & Nehaniv (2005), All Else Being Equal Be Empowered](https://researchprofiles.herts.ac.uk/en/publications/all-else-being-equal-be-empowered/); institutional abstract | Future control expressed through action-channel capacity. | Information-theoretic capacity of distinguishable observations differs from a count of individually achievable named predicates. |
+| L12 [Luo et al. (2025), interdependent hypergraph resilience](https://www.sciencedirect.com/science/article/pii/S0378437125004406); indexed abstract | Failure and recovery spreading in higher-order network structures. | Not a demonstrated equivalence to the project's budgeted, commanded construction semantics; needs full-text comparison. |
+| L13 [Hordijk & Steel (2004), autocatalytic self-sustaining sets](https://pubmed.ncbi.nlm.nih.gov/15038982/); indexed abstract | Reaction networks with food-generated, self-sustaining subsets. | Related production closure, not the same finite inventory, horizon, or policy problem. No claim of equivalence or novel biology. |
+
+## 3. Scoped reductions (our derivations, not attributed theorems)
+
+### A. Compiling bounded constructive reachability into ordinary planning
+
+Consider S1's deterministic, no-shock, unit-time finite profile. Let C be the held capabilities, r the integer stock, t the elapsed tick, H the horizon. For each capability c use Boolean predicate held(c). For each stock coordinate i, encode each legal value v by a one-hot predicate stock_i(v). The finite upper bound is initial stock_i plus H times the maximum single-action yield_i (or zero with no actions). Encode the tick by one-hot predicates tick(t). For every registered action, legal tick t below H and stock tuple r satisfying its cost vector, create a ground operator with preconditions for held prerequisites, tick and stock. Add held(output), replace tick(t) with tick(t+1), replace changed stock predicates with their updated values. Preserve all unchanged predicates; include WAIT. Omit stock updates that would exceed the finite bound (none can do so along a reachable history). Use a separate planning problem per goal, or add an absorbing success predicate for goal attainment within the horizon. Disable generative operators in E0, retain them in E+.
+
+Induction: the one-hot invariants hold initially; each legal G2 step has exactly its corresponding grounded transition and every applicable operator decodes to a legal G2 step. Thus the sets of reachable named goals and earliest action lengths match for each arm. The compilation may be expensive, and does not establish an efficient reduction for general models. A numeric planning language such as PDDL2.1 is an obvious alternative representation; this document does not supply or run an external PDDL translator. GOG is consequently a comparative query over ordinary planning tasks, not by itself a new reachability law.
+
+### B. Viability and attainability are different quantifiers
+
+In a discrete deterministic system let K be the set of admissible states. Bounded viability asks whether a policy can keep the state inside K at every tick through H. Bounded reachability asks whether some feasible history has a goal state at some tick through H. The first can hold with no attainment of a particular goal; the second can hold with no ability to remain within a given safety set. Combining reachability and path constraints is conventional. A meaningful project claim must specify the constraints and target rather than conflate these queries.
+
+### C. Restoration as an augmented stochastic-control query
+
+For finite bounded B4/B6-type models, include the latent physical state, fault scenario, tick and any pending sensor queue in the state. Append two hidden evaluator flags L (actual fault-caused loss of the declared active goal has occurred) and R (that lost goal has subsequently been regained). Initialize flags false, update L at the fault boundary and set R only after true L and subsequent attainment. The policy receives the specified delayed/noisy observations and acceptance history, not the flags or hidden scenario. With a fixed policy and complete follow-up, the terminal flag masses give Pr(L and R) and Pr(L). Their ratio is the strict conditional restoration target when the denominator is positive. Known pre-fault input and stipulated finite laws allow ordinary augmented-state probability propagation. A fixed-policy evaluation is not the same as optimizing a ratio across policies when loss eligibility can change. This construction is a representation argument, not a proof of all B4/B6 implementations or general POMDP equivalence. Missing follow-up in field data requires separate measurement/estimand handling.
+
+### D. R1 versus hitting sets and reliability
+
+Given nonempty support footprints S_j in a declared exposed-event universe, a hitting set intersects each footprint. If two footprints are disjoint, no singleton can hit both; so the minimum hitting set has cardinality at least two. The converse fails for footprints {a,b}, {b,c}, {a,c}; each pair intersects, but two events hit all. Protected empty footprints require separate conventions (no finite hitting set in that scope). This is a distinction between packing and transversal size, not a novel reliability theorem. It does not imply a recovery probability, since feasibility, simultaneous preparation, event likelihood, exposure coverage and policy can differ. The counterexample and C2a negative result are documented in [N1](R16M-N1-novelty-and-R1-decision.md).
+
+### E. Empowerment is not GOG
+
+In a simplified finite channel with deterministic final observation O=f(A) for action sequence A, maximum mutual information over input distributions is log2 of the number of distinct attainable observations (choose one representative action sequence per distinct output uniformly). This need not equal the number of named goal predicates: several predicates can hold together in one observation, or different outcomes can be indistinguishable to the observer. For two terminal observations differing in an unobserved variable, a goal count can be positive while observation-channel capacity is zero. GOG also compares two permissions, whereas empowerment concerns a channel. This illustrative derivation is not an equivalence with the full published empowerment formulation.
+
+## 4. Decision matrix for S3
+
+| Claim | Current disposition | Evidence to change disposition |
+|---|---|---|
+| New finite-state theory of operational attainability | Not supported as a distinct mathematical foundation by the scoped compilation | Precisely defined result beyond known models, proof and prior-art review |
+| New mathematical law from GOG nonnegativity | Definitional under nested permissions | No novelty claim for nesting; separate genuinely new conjecture |
+| R1 superior predictor | R8 null, C2a negative; N1 pause maintained | Independent justification of nonredundant prospective population, matched strong baseline and preregistration |
+| Adaptive grouping superior solver | Negative versus singleton indexing on reused GOG-2a suite | Independent prospective benchmark against stronger ordinary planners; not further tuning that suite |
+| Integrated explanation of construction, loss, retention and recovery | Plausible descriptive contribution; originality and usefulness not established | Independent reviewer and task-specific usefulness evidence |
+| New science of novelty or open-ended creation | Unsupported; adjacent possible and higher-order novelty research predate this project | A substantially new, testable representation and comparison to prior art |
+
+## 5. Next gates
+
+S2b: extend the search to primary technical text for resource planning, Petri nets, factored planning, POMDP/model checking of path properties, dynamic fault trees, dynamic networks and causal inference; include real options and evolvability. Use explicit database coverage and reproducible screening if making a systematic-review claim. Investigate existing notions of recovery after actual loss under a fixed policy; absence of a match in these 13 records proves nothing about priority. Review chapters of L10 rather than relying on the abstract. Record all inaccessible or excluded work, and invite independent reviewer challenge.
+
+S3: an independent novelty assessment can recommend positioning the work as a transparent operational analysis and negative-results monograph, instead of an independent science. This is a proposed direction, not a reviewer verdict. B7's independent evidence gate remains blocked. No H1 registration, feature swap, sealed access, new benchmark, or physical result. Historical [S1 status](R16R-S1-status.json) is preserved. No claims of priority from this targeted map.
