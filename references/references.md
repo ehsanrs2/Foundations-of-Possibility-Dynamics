@@ -20,3 +20,8 @@ Full mathematical equivalence audit with dynamic hypergraph reachability, AND/OR
 ## S2a targeted extension (29 November 2026)
 
 See the [source register](../research/R16S-S2-source-register.json) for 13 selected works, actual search queries, access levels and failed retrievals, and the [analytical comparison](../research/R16S-S2a-literature-comparison.md). These supplement the historical bibliography; not a systematic search or full-text verification of every work.
+
+
+## S2b technical extension (29 November 2026)
+
+See the [technical source register](../research/R16T-S2b-source-register.json) and [formal comparison](../research/R16T-S2b-formal-prior-art.md): Petri nets, conditional probabilistic model checking, causal selection, real options, evolvability and network recovery. Seven new selected records and one revisited record; access limits and incomplete full-text review are explicit.
