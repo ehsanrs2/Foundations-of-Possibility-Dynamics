@@ -1,8 +1,10 @@
 # Contents — Foundations of Possibility Dynamics
 
-**Working scientific monograph v0.2 (26 October 2026). Not peer reviewed.**
+**Working scientific monograph v0.3 (29 November 2026). Developer-authored editorial draft; not independently peer reviewed.**
 
-This book develops a bounded operational formalism and a research agenda. It does not claim a discovered general law or an established academic field.
+An operational framework for capability creation, loss, retention and recovery. No established independent science or validated general theory is claimed.
+
+[Historical v0.2 snapshot](https://github.com/ehsanrs2/Foundations-of-Possibility-Dynamics/tree/6ef13ee91684dc55f0bd1c33fa5e16c7213968a5/book) · [Revision record](../research/R16V-S4-book-revision.md) · [S3 decision and review packet](../research/R16U-S3-novelty-disposition.md).
 
 ## Part I — Concepts and mathematics
 
@@ -12,9 +14,9 @@ This book develops a bounded operational formalism and a research agenda. It doe
 4. [Candidate measures and mathematical consistency](04-measures.md)
 5. [A reproducible didactic example](05-toy-case.md)
 
-## Part II — Experimental program
+## Part II — Development evidence and next decisions
 
-6. [Controlled experiments](06-experimental-design.md)
+6. [Experimental systems and controlled comparisons](06-experimental-design.md)
 7. [Validity threats and counterexamples](07-validity-threats.md)
 8. [Research agenda and gates](08-research-agenda.md)
 
@@ -25,27 +27,14 @@ This book develops a bounded operational formalism and a research agenda. It doe
 
 ## Supporting record
 
-[Protocol P1](../research/protocol.md) · [Claims ledger](../research/claims.md) · [Scientific review](../research/scientific-review-v0.2.md) · [Bibliography](../references/references.md) · [Glossary](../glossary.md)
+[Glossary](../glossary.md) · [Claims ledger](../research/claims.md) · [Historical protocol P1](../research/protocol.md) · [Historical scientific review v0.2](../research/scientific-review-v0.2.md) · [Bibliography](../references/references.md).
+
+The original protocol and appendices preserve historical definitions, questions and proof boundaries; the current decision is described in Chapters 6–10 and S3. H1 remains DRAFT_NOT_PREREGISTERED, zero confirmatory samples, zero independent field labels, sealed families untouched.
 
 ## Technical appendices
 
-[Appendix A — Propositions, proofs and counterexamples](../appendices/A-mathematical-propositions.md) · [Appendix B — Provenance and reproduction](../appendices/B-reproducibility.md)
+[Appendix A — Propositions, proofs and counterexamples](../appendices/A-mathematical-propositions.md) · [Appendix B — Provenance and reproduction](../appendices/B-reproducibility.md) · [Appendix C — Physical fault-event ontology](../appendices/C-fault-event-ontology.md) · [Appendix D — Separate predictive and causal estimands](../appendices/D-predictive-estimands.md).
 
+## Review and evidence
 
-## Critical peer-review response
-
-[Issue #8 novelty audit](../research/novelty-audit-v0.3.md) · [Issue #9 metric audit and counterexamples](../research/gbr-metric-audit-v0.3.md). These add **negative controls and conditional limitations**, not a claim that the review is resolved or that H1 is confirmed.
-
-## Reviewer-response appendices
-
-[Appendix C — Physical fault-event ontology and scoped route comparison](../appendices/C-fault-event-ontology.md) · [Appendix D — Separate predictive and causal estimands](../appendices/D-predictive-estimands.md).
-
-
-## Primary research design — prospective only
-
-[Study design for H1, version 0.1 (draft, not preregistered)](../research/P1-H1-study-design-v0.1.md) · [machine-readable preregistration blockers](../research/p1_h1_design_candidate_v0_1.json).
-
-
-## Motivation and falsifiability boundary
-
-[Why study changing operational possibility?](../research/scientific-motivation-and-boundaries.md) · [R6 variable synthetic risk and known-model Bayes reference](../research/R6-variable-risk-and-exact-baseline.md).
+[S1 synthesis](../research/R16R-S1-scientific-synthesis.md) · [S2a](../research/R16S-S2a-literature-comparison.md) · [S2b](../research/R16T-S2b-formal-prior-art.md) · [S3 decisions](../research/R16U-S3-disposition.json) · [Blank independent reviewer response](../research/R16U-S3-review-response-template.md). The source map is targeted, not systematic. [Historical H1 draft](../research/P1-H1-study-design-v0.1.md) is not preregistered; D06 is a separate untested question.
