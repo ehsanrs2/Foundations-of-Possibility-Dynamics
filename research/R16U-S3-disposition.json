@@ -1,0 +1,180 @@
+{
+  "schema": "R16U_S3_DEVELOPER_DISPOSITION_V1",
+  "as_of": "2026-11-29",
+  "source_main": "cfb15774ee95edd0b681dbcdcac46cdd839fa1c0",
+  "classification": "DEVELOPER_PROPOSAL_NOT_INDEPENDENT_REVIEW",
+  "source_registers": [
+    "R16S-S2-source-register.json",
+    "R16T-S2b-source-register.json"
+  ],
+  "independent_review_completed": false,
+  "systematic_review_completed": false,
+  "scientific_novelty_established": false,
+  "external_solver_executed": false,
+  "H1": {
+    "feature": "R1_scoped_pair_pre_fault",
+    "status": "DRAFT_NOT_PREREGISTERED",
+    "confirmatory_samples": 0,
+    "field_labels": 0,
+    "sealed_families_accessed": false
+  },
+  "open_issues": [
+    3,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "items": [
+    {
+      "id": "D01",
+      "claim": "Bounded constructive state-transition semantics",
+      "category": "ESTABLISHED",
+      "disposition": "RETAIN_AS_SCOPED_BACKGROUND",
+      "evidence": [
+        "R16R-S1-scientific-synthesis.md",
+        "R16S-S2a-literature-comparison.md",
+        "R16T-S2b-formal-prior-art.md"
+      ],
+      "antecedents": [
+        "L01",
+        "L02",
+        "L14"
+      ],
+      "boundary": "Finite no-shock unit-tick profile only; not all dynamic hypergraphs or open-ended type creation.",
+      "exit": "Correct any failed encoding correspondence; no foundational priority claim."
+    },
+    {
+      "id": "D02",
+      "claim": "GOG nonnegativity and newly attainable named goals",
+      "category": "ESTABLISHED",
+      "disposition": "RETAIN_DESCRIPTIVE_ONLY",
+      "evidence": [
+        "R16R-S1-scientific-synthesis.md",
+        "R16T-S2b-formal-prior-art.md"
+      ],
+      "antecedents": [
+        "L01",
+        "L02",
+        "L14"
+      ],
+      "boundary": "Nested permissions; fixed goal ontology; individual attainability, not joint feasibility, utility or causality.",
+      "exit": "If goal ontology or permission nesting changes, restate scope; no novelty claim from set inclusion."
+    },
+    {
+      "id": "D03",
+      "claim": "Historical R1 adds practically useful predictive accuracy",
+      "category": "UNSUPPORTED",
+      "disposition": "PAUSE_CONFIRMATORY_PREPARATION",
+      "evidence": [
+        "R8-development-summary-seed20261101.json",
+        "R16M-N1-novelty-and-R1-decision.md",
+        "R16K-C2-grouped-development-and-next-gates.md"
+      ],
+      "antecedents": [
+        "L06",
+        "L16",
+        "L20"
+      ],
+      "boundary": "R8 null and C2a negative on designed populations; no population-level rejection.",
+      "exit": "Retire candidate unless independent reviewer justifies a prospective nonredundant population, same-information strong baseline, meaningful effect and frozen test protocol."
+    },
+    {
+      "id": "D04",
+      "claim": "Adaptive GOG grouping improves full computational cost",
+      "category": "UNSUPPORTED",
+      "disposition": "PAUSE_ADAPTIVE_TUNING",
+      "evidence": [
+        "R16Q-GOG2a-CI-summary-20261128.json",
+        "R16Q-GOG-review-and-next-decision.md"
+      ],
+      "antecedents": [
+        "L03",
+        "L14"
+      ],
+      "boundary": "Two CI runs on same 28 developer fixtures; negative aggregate timing versus singleton, not general impossibility.",
+      "exit": "Retire current efficiency claim unless prospective external-domain benchmark is justified; no tuning reused suite as fresh evidence."
+    },
+    {
+      "id": "D05",
+      "claim": "Integrated analysis of creation, loss, retention and strict regain",
+      "category": "INTEGRATIVE",
+      "disposition": "RETAIN_PROVISIONAL_FRAMEWORK",
+      "evidence": [
+        "R16R-S1-scientific-synthesis.md",
+        "R16T-S2b-formal-prior-art.md"
+      ],
+      "antecedents": [
+        "L04",
+        "L05",
+        "L06",
+        "L07",
+        "L15",
+        "L16",
+        "L20"
+      ],
+      "boundary": "Explicit operational definitions and traceability; distinctiveness and practical usefulness not established.",
+      "exit": "Retain as descriptive or educational synthesis if reviewer finds no distinct scholarly contribution; correct any misleading endpoint."
+    },
+    {
+      "id": "D06",
+      "claim": "Auditable endpoint and evidence-admission workflow reduces assessment errors",
+      "category": "NOVELTY_CANDIDATE",
+      "disposition": "REVIEW_BEFORE_PROSPECTIVE_PROTOCOL",
+      "evidence": [
+        "R16G-B6-noisy-observation-and-evidence-gate.md",
+        "R16H-B7-independent-testbed-feasibility.md",
+        "R16L-B7a-local-process-operational-pilot.md",
+        "R16T-S2b-formal-prior-art.md"
+      ],
+      "antecedents": [
+        "L05",
+        "L06",
+        "L15",
+        "L16",
+        "L19",
+        "L20"
+      ],
+      "boundary": "New question about practical workflow usefulness, not established novelty or a new predictor; no independent labels.",
+      "exit": "Do not proceed without independent task definition, competent existing-method comparator, independent ground truth and prospective criterion; retire if no reproducible meaningful benefit."
+    },
+    {
+      "id": "D07",
+      "claim": "Construction causes better restoration or higher value",
+      "category": "UNSUPPORTED",
+      "disposition": "NO_CAUSAL_CLAIM",
+      "evidence": [
+        "R16T-S2b-formal-prior-art.md"
+      ],
+      "antecedents": [
+        "L17",
+        "L19"
+      ],
+      "boundary": "Risk-set selection, utility and intervention differ from permission-based reachability.",
+      "exit": "Separate intervention design and identifiable estimand required; no H1 substitution."
+    },
+    {
+      "id": "D08",
+      "claim": "New general science or physical law of open-ended possibilities",
+      "category": "UNSUPPORTED",
+      "disposition": "WITHDRAW_AS_CURRENT_CLAIM",
+      "evidence": [
+        "R16S-S2a-literature-comparison.md",
+        "R16T-S2b-formal-prior-art.md"
+      ],
+      "antecedents": [
+        "L08",
+        "L09",
+        "L10",
+        "L11",
+        "L13",
+        "L18"
+      ],
+      "boundary": "Current type universe fixed; not unrepresented novelty, universal dynamics or priority.",
+      "exit": "Requires a separately defined and independently supported theory with falsifiable predictions and prior-art review; not a current deliverable."
+    }
+  ],
+  "next": "EXTERNAL_REVIEW_OR_HISTORICALLY_TRACEABLE_EDITORIAL_REVISION_WITH_EXPLICIT_UNREVIEWED_STATUS",
+  "book_version": "0.2_UNCHANGED"
+}
