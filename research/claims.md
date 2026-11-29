@@ -203,3 +203,8 @@ C-083: S3 classifies eight candidate claims as established scoped background, pr
 ## S4 — editorial synthesis v0.3 (2026-11-29)
 
 C-084: S4 rewrites all ten chapters around scoped operational attainability, established comparators, actual positive and negative development evidence, and explicit S3 dispositions. The historical v0.2 text is preserved at the pinned pre-revision commit with recorded blob IDs. The primary R1 and adaptive GOG advantage claims remain paused; D06 is untested and separate. **Status: unreviewed editorial draft, no new scientific experiment, independent review, systematic literature review or empirical validation.** H1 remains DRAFT_NOT_PREREGISTERED, zero confirmatory and independent field samples, sealed families untouched; all six scientific issues remain open. See [revision record](R16V-S4-book-revision.md) and [manifest](R16V-S4-book-revision.json).
+
+
+## S5 — independent review preparation (2026-11-29)
+
+C-085: S5 provides a reviewer guide, pinned v0.3 source snapshot, blank S3 review form, unsent invitation draft and a review-packet builder with byte-integrity checks. The snapshot's successful book CI is recorded separately from newly generated reading copies. **Status: review preparation only, no reviewer appointed or contacted, no independent judgment, new experiment or scientific promotion.** The original H1, sealed families and six open scientific issues remain unchanged. See [review guide](R16W-S5-review-guide.md) and [packet metadata](R16W-S5-review-packet.json).
