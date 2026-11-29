@@ -15,3 +15,8 @@ Full mathematical equivalence audit with dynamic hypergraph reachability, AND/OR
 
 
 7. **Ruijters, E. J. J., & Stoelinga, M. I. A. (2015).** Fault tree analysis: A survey of the state-of-the-art in modeling, analysis and tools. *Computer Science Review*, 15–16, 29–62. [DOI: 10.1016/j.cosrev.2015.03.001](https://doi.org/10.1016/j.cosrev.2015.03.001). Prior art on path/cut sets, dynamic fault trees, common-cause events and quantitative reliability.
+
+
+## S2a targeted extension (29 November 2026)
+
+See the [source register](../research/R16S-S2-source-register.json) for 13 selected works, actual search queries, access levels and failed retrievals, and the [analytical comparison](../research/R16S-S2a-literature-comparison.md). These supplement the historical bibliography; not a systematic search or full-text verification of every work.
