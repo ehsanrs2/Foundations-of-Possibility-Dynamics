@@ -1,37 +1,33 @@
 # Chapter 5 — A minimal constructed example
 
-**Status: didactic demonstration, not confirmatory evidence.**
+**Status: didactic model and counterexamples, not confirmatory evidence.**
 
 ## 5.1 Scenario and assumptions
 
-A system initially has six capabilities: power, sensor, wire transmitter, LED, timer and assembly device. The alarm goal is reachable through an existing wire transmitter. A second plan constructs an optical transmitter from LED, timer and assembly device, using a kit and an extra step. Both routes use power and sensor.
-
-The illustrative shock model declares only four exposed components: wire transmitter, LED, timer and assembly device. Power and sensor are assumed protected for **that specific shock experiment**, rather than inherently invulnerable.
+A system initially has power, sensor, wire transmitter, LED, timer and assembly device. It can deliver an alarm through the wire; another plan constructs an optical transmitter using one kit and then delivers the alarm. Both paths need power and sensor. The illustrative exposure set includes the wire transmitter, LED, timer and assembly device; shared power and sensor are protected only by stipulation in this particular experiment.
 
 ## 5.2 Deterministic outcomes
 
-| Computed quantity | Initially | After loss of wire transmitter |
+| Computed quantity | Initially | After removing wire transmitter |
 |---|---:|---:|
-| Goal reachable without construction | Yes | No |
-| Goal reachable with construction | Yes | Yes |
+| Alarm reachable without construction | Yes | No |
+| Alarm reachable with construction | Yes | Yes |
 | GOG | 0 | 1 |
-| GBR gain | 1 | 0 |
+| Historical GBR gain | 1 | 0 |
 
-The first row pair proves only that a previously reachable goal can gain a second route without increasing the number of reachable goals. The numeric GBR result depends on the vulnerability definition and the archived two-plan code; it is **not** independent evidence of general resilience.
+Initially the new path does not add a new named end goal. After removing the wire, the alarm becomes reachable only in the constructive arm. Historical GBR gain is zero there because it sums only over baseline-reachable goals. None of these outcomes by itself proves an executed recovery: the alarm may not have been active before the event, or the witness may rely on advance knowledge.
 
 ## 5.3 Counterexamples
 
-Removal of *power* or *sensor* disables **both** paths. If the kit budget is zero or the available horizon is one step, the optical plan is infeasible. Correlated failures can also defeat formally disjoint paths. These boundary conditions matter as much as the successful wire-failure example.
+Removing shared power or sensor defeats both routes. Removing the kit or shortening the window can prevent construction. Duplicate software names may falsely suggest distinct physical backups; disjoint supports under a narrow exposure model can hide common causes. With two separate channels competing for one kit, either may be individually feasible while both cannot be jointly prepared.
+
+For a separate causal example, suppose half of episodes lose and regain a service and half lose it without regain. Construction prevents loss in the first half and changes nothing in the second. Loss risk falls from 1 to 1/2, restoration among the lost falls from 1/2 to 0, and unresolved-loss mass remains 1/2. This does not imply harm to restoration in the always-loss group. It shows why endpoint denominators matter.
 
 ## 5.4 Reproduction
 
-The exact v0.1 scenario is retained as [Python source](../experiments/toy_case.py) and [archived JSON](../experiments/toy_case_results_v0_1.json), with [seven regression checks](../tests/test_toy_case.py). Run:
+The original scenario is retained in [toy_case.py](../experiments/toy_case.py), [archived JSON](../experiments/toy_case_results_v0_1.json) and [regression checks](../tests/test_toy_case.py). G1 reconstructs the explicit rule graph in [p1_gate1.py](../experiments/p1_gate1.py). Run:
 
-    python -m unittest discover -s tests -v
+    python -m unittest tests.test_toy_case -v
     python -m experiments.toy_case
 
-Tests establish deterministic software behavior, **not** that GBR is novel, causally relevant, or superior to existing network-science measures.
-
-## 5.5 G1 reconstruction as an explicit rule graph
-
-The scenario now has three named rules: an ordinary wire-alarm use rule; a **generative** optical-transmitter construction rule requiring LED, timer and assembly; and an ordinary optical-alarm use rule. Time and kit costs are included for each legal sequence. The rule graph and its plan ancestry are executable in [G1](../experiments/p1_gate1.py). With the initial exposure set, GOG remains zero while GBR gain equals one. After a wire-source fault, the optical sequence can still reach the goal if prerequisites survive; after deleting a shared sensor or power input, neither route reaches the goal. This example remains constructed, not representative data.
+The causal example is a stipulated mathematical counterexample from [S2b](../research/R16T-S2b-formal-prior-art.md), not a measured dataset. Both demonstrate distinctions and limitations, not superiority of a metric or empirical effectiveness.
