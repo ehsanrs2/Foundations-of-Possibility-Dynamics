@@ -99,7 +99,7 @@ class B7TestbedFeasibilityTests(unittest.TestCase):
 
     def test_no_fault_caused_loss_does_not_become_success(self):
         case = deepcopy(self.demo)
-        case["assessor"]["held_after"] = True
+        case["assessor"].update(held_after=True, regained_at=None)
         x = validate_structure(case)
         self.assertEqual(x["endpoint_dry_run"], "NOT_AT_RISK")
 
