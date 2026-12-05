@@ -191,6 +191,11 @@ def validate_structure(bundle: dict) -> dict:
         "local_checksum_is_independent_signature": False,
         "cutoff_contract": CUTOFF_CONTRACT,
         "commands_by_cutoff": commands_by_cutoff if not errors else None,
+        # CENSORED means not confirmed by the cutoff; this flag identifies
+        # interval overlap, not a proof that the service was still absent.
+        "regain_interval_overlaps_cutoff": (
+            reg is not None and reg - error <= followup < reg + error
+            if not errors else None),
     }
 
 
