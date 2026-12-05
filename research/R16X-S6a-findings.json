@@ -1,0 +1,167 @@
+{
+  "schema": "R16X_S6A_CRITICAL_AUDIT_V1",
+  "reviewed_commit": "595ae3cb8d53ac51edb2c9219168cff813e5321e",
+  "classification": "SINGLE_ASSISTANT_MULTI_LENS_INTERNAL_REVIEW_NOT_INDEPENDENT",
+  "reviewers_independent": false,
+  "external_review_unavailable_reported_by_owner": true,
+  "reviewer_invited": false,
+  "independent_review_completed": false,
+  "scientific_novelty_established": false,
+  "S5": {
+    "pr": 54,
+    "state_at_review": "OPEN_CI_SUCCESS",
+    "packet_run": 46250606350,
+    "artifact_id": 15305737520
+  },
+  "scope": "All ten v0.3 chapters reviewed against selected appendices, code paths and existing evidence; not exhaustive line-by-line code/security review; no new systematic literature search.",
+  "findings": [
+    {
+      "id": "RT01",
+      "lens": "A",
+      "severity": "HIGH",
+      "status": "CONFIRMED_TEXT_DEFECT",
+      "path": "appendices/A-mathematical-propositions.md",
+      "location": "A.6",
+      "title": "Static route survival mislabeled as strict restoration",
+      "acceptance": "Use survival terminology; add a separate strict actual-loss recovery counterexample with policy/deadline fixed.",
+      "state": "OPEN"
+    },
+    {
+      "id": "RT02",
+      "lens": "A",
+      "severity": "HIGH",
+      "status": "CONFIRMED_TEXT_DEFECT",
+      "path": "book/04-measures.md",
+      "location": "4.3",
+      "title": "R1 description suggests physical-mechanism distinctness and per-pair coverage, but canonical key and all-path coverage guard govern assessment",
+      "acceptance": "State exact canonical key, all-path guard and allowed shared protected mechanisms; align Appendix C and glossary; test three-path empty-footprint case.",
+      "state": "OPEN"
+    },
+    {
+      "id": "RT03",
+      "lens": "E",
+      "severity": "HIGH",
+      "status": "CONFIRMED_CODE_DEFECT_BY_INSPECTION",
+      "path": "experiments/p1_r16e_b4_hidden_fault_policy.py",
+      "location": "history_oracle_value, prefix replay",
+      "title": "Canonical command compared to physical disabled action IDs; replay can create impossible state",
+      "acceptance": "Use a.name for disable check; add three-tick alias+disable prefix witness and history DP comparison; independently verify full replay.",
+      "state": "OPEN"
+    },
+    {
+      "id": "RT04",
+      "lens": "E",
+      "severity": "HIGH",
+      "status": "CONFIRMED_CODE_DEFECT_BY_INSPECTION",
+      "path": "experiments/p1_r16h_b7_testbed_feasibility.py",
+      "location": "validate_structure",
+      "title": "Follow-up cutoff between fault and after snapshot permits use of future eligibility",
+      "acceptance": "Return unknown eligibility or reject inconsistent cutoff record; distinguish event time, evidence time and observation window; test before/at/after boundaries.",
+      "state": "OPEN"
+    },
+    {
+      "id": "RT05",
+      "lens": "E",
+      "severity": "HIGH",
+      "status": "CONFIRMED_CODE_DEFECT_BY_INSPECTION",
+      "path": "experiments/p1_r16h_b7_testbed_feasibility.py",
+      "location": "validate_structure",
+      "title": "Regain timestamp allowed with no actual loss; chronology ignores clock uncertainty and accepts actions after follow-up",
+      "acceptance": "Require regain only following actual loss; specify cutoff scope, interval order with error bounds and ambiguous-event dispositions; no field admission.",
+      "state": "OPEN"
+    },
+    {
+      "id": "RT06",
+      "lens": "C",
+      "severity": "HIGH",
+      "status": "KNOWN_UNRESOLVED_LIMIT",
+      "path": "experiments/p1_r16k_c2_grouped_development.py",
+      "location": "evaluate, grouped_brier, validate_split",
+      "title": "Rows grouped but families deterministic and related; truth and candidate computed in same worker, no strong full-input predictive comparator",
+      "acceptance": "Keep C2a negative scoped; separate oracle from candidate timing and information channels for any future comparison; no reopening H1 without justification.",
+      "state": "OPEN"
+    },
+    {
+      "id": "RT07",
+      "lens": "B",
+      "severity": "HIGH",
+      "status": "KNOWN_UNRESOLVED_LIMIT",
+      "path": "research/R16T-S2b-source-register.json",
+      "location": "sources / deferred",
+      "title": "Targeted partial-text map cannot certify novelty, especially D06 versus competent practice",
+      "acceptance": "No priority language; if D06 pursued, inspect primary full-text standards and directly comparable workflows first.",
+      "state": "OPEN"
+    },
+    {
+      "id": "RT08",
+      "lens": "D",
+      "severity": "MEDIUM",
+      "status": "CLARIFICATION_REQUIRED",
+      "path": "book/03-formal-foundations.md",
+      "location": "3.1–3.3",
+      "title": "Generic goal predicates and environmental states can exceed implemented held-token profile; creation relative to permission versus actual acquisition",
+      "acceptance": "Separate broad schema, finite proof assumptions and executable type-membership goals; explicitly define reference state, arm and observer.",
+      "state": "OPEN"
+    },
+    {
+      "id": "RT09",
+      "lens": "C",
+      "severity": "HIGH",
+      "status": "KNOWN_UNRESOLVED_LIMIT",
+      "path": "research/R16Q-GOG2a-CI-summary-20261128.json",
+      "location": "runs",
+      "title": "Two reused-suite timing summaries not independent replications; no external solver conformance",
+      "acceptance": "Preserve negative comparison; external P/T net and probabilistic solver validation first, same endpoints and boundaries; no speed claim.",
+      "state": "OPEN"
+    },
+    {
+      "id": "RT10",
+      "lens": "D",
+      "severity": "MEDIUM",
+      "status": "CONFIRMED_TEXT_DEFECT",
+      "path": "appendices/D-predictive-estimands.md",
+      "location": "D.1 C and D.2",
+      "title": "Causal expression E[Y(1)-Y(0)] not well-defined if strict conditional outcome undefined in either arm",
+      "acceptance": "Treat formula as requiring a common well-defined outcome; distinguish loss risk, joint loss/regain and always-loss stratum; leave causal track unidentified.",
+      "state": "OPEN"
+    },
+    {
+      "id": "RT11",
+      "lens": "E",
+      "severity": "MEDIUM",
+      "status": "CONFIRMED_BUILD_LIMIT",
+      "path": "scripts/check_book.py",
+      "location": "check and build_book.sh",
+      "title": "Local-link checker checks paths only; output reading links to repository-relative research files may fail after export",
+      "acceptance": "Validate anchors and rendered internal/external links; test offline HTML/EPUB navigation and math; do not claim visual inspection.",
+      "state": "OPEN"
+    },
+    {
+      "id": "RT12",
+      "lens": "C",
+      "severity": "HIGH",
+      "status": "KNOWN_UNRESOLVED_LIMIT",
+      "path": "research/R16L-B7a-local-process-operational-pilot.md",
+      "location": "pilot design",
+      "title": "Owned process operator/assessor same, no independent source or admitted field episodes",
+      "acceptance": "Preserve zero field labels; no substitution of generated evidence; only authorized independently observed apparatus if feasible.",
+      "state": "OPEN"
+    }
+  ],
+  "H1": {
+    "feature": "R1_scoped_pair_pre_fault",
+    "status": "DRAFT_NOT_PREREGISTERED",
+    "confirmatory_samples": 0,
+    "field_labels": 0,
+    "sealed_families_accessed": false
+  },
+  "open_issues": [
+    3,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "next": "S6B_REPAIR_AND_MATHEMATICAL_VERIFICATION_BEFORE_EXTERNAL_SOLVER_CONFORMANCE"
+}
