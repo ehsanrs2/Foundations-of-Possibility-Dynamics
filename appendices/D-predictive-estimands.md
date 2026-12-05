@@ -23,7 +23,7 @@ Positive means improved held-out predictive loss. **H0: Delta ≤ 0; H1: Delta >
 \Delta_{\mathrm{causal}}=\mathbb E[Y(1)-Y(0)].
 \]
 
-Manipulating a numerical score is not automatically a causal intervention. Interference, measurement validity and confounding control must be specified independently. This is **exploratory and unidentified**, not inferred from A or B.
+This generic contrast requires a common, well-defined outcome in both potential intervention arms. If Y is the strict actual-loss-conditioned outcome below, it is undefined for an arm with zero loss probability; the displayed contrast then cannot be evaluated by assigning zero or one. Unconditional loss risk, joint loss-and-regain, and loss-without-regain by H are distinct well-defined candidates for a single declared fault and complete follow-up. An always-loss principal stratum would require a separate target and identification assumptions; randomization alone need not identify it. Manipulating a numerical score is not automatically a causal intervention. Interference, measurement validity and confounding control must be specified independently. This is **exploratory and unidentified**, not inferred from A or B.
 
 ## D.2 A candidate strict-restoration denominator (not yet frozen)
 
