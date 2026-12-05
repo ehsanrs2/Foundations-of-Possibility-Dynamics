@@ -5,6 +5,9 @@ from itertools import product
 import unittest
 
 from experiments.p1_gate1 import Plan
+from experiments.p1_gate2 import Action, Fault, Model
+from experiments.p1_r3_policy_rollout import Case, FixedPolicy, Trial
+from experiments.p1_r7_silent_observation import execute_observable, independent_observable_oracle
 from experiments.fault_ontology_r1 import FaultOntology, assess
 from experiments.p1_r16e_b4_hidden_fault_policy import (
     WAIT, _commands, _projection, _history_pre_snapshot, _run_one,
@@ -15,6 +18,25 @@ from experiments.p1_r16h_b7_testbed_feasibility import synthetic_demo, validate_
 
 
 class RepairRegressions(unittest.TestCase):
+    def test_surviving_spare_does_not_determine_strict_restoration(self):
+        fault = Fault(0, frozenset({"service"}), (0,))
+        case = Case("declared_loss", Fraction(1), fault)
+        policy = FixedPolicy(("restart", "prepare"), ("restart", "prepare"))
+        for prerequisite, expected in (("spare", 1), ("stage", 0)):
+            base = Model(frozenset({"service", "spare"}), frozenset({"service"}),
+                         ("kit",), (1,), (
+                             Action("restart", frozenset({prerequisite}),
+                                    "service", (0,), (0,)),
+                             Action("prepare", frozenset({"spare"}),
+                                    "stage", (0,), (0,))),
+                         1, Fault(0, frozenset(), (0,)))
+            trial = Trial(base, policy, (case,))
+            outcome = execute_observable(trial, case)
+            self.assertEqual(outcome, independent_observable_oracle(trial, case))
+            self.assertIn("spare", outcome.steps[0].observed_caps)
+            self.assertIn("service", outcome.lost_at_fault)
+            self.assertEqual(outcome.result("service"), expected)
+
     def test_r1_shared_protected_and_global_coverage(self):
         scope = FaultOntology("RT02", {"p": "shared", "a": "A", "b": "B",
                                        "c": "protected_C"},
@@ -110,6 +132,7 @@ class RepairRegressions(unittest.TestCase):
             r = self.dry_run(cutoff)
             self.assertEqual(r["endpoint_dry_run"], expected)
             self.assertEqual(r["commands_by_cutoff"], count)
+            self.assertEqual(r["regain_interval_overlaps_cutoff"], cutoff == "07")
 
     def test_b7_regain_without_loss_blocked(self):
         for key, value in (("held_before", False), ("held_after", True)):
