@@ -6,7 +6,7 @@
 
 In a broad model, the state is $(C_t,r_t,e_t)$, where $C_t\subseteq U$ is a set of held capability types, $r_t$ is a resource vector and $e_t$ represents environmental conditions. Specify the finite type universe $U$, goal predicates, horizon, initial inventory, admissible actions, and whether cost is cumulative or consumable stock. A fixed type universe is not open-ended novelty.
 
-The implemented deterministic G2/GOG profile is narrower: durable capabilities, nonnegative integer stock, positive prerequisites, single-output atomic unit-tick actions and optional WAIT. An action $a$ has prerequisites $P_a$, output $o_a$, consumption $k_a$, yield $y_a$, and a construction flag. It is legal if $P_a\subseteq C_t$ and $r_t\geq k_a$ componentwise. The next state is
+The implemented deterministic G2/GOG profile is narrower: a fixed finite type vocabulary, named goals tested by membership in the held set, durable capabilities, nonnegative integer stock, positive prerequisites, single-output atomic unit-tick actions and optional WAIT. There is no independent environmental transition in this no-shock profile. The broader predicate notation below denotes the membership test in the executable profile; arbitrary predicates would require a separately specified encoding. An action $a$ has prerequisites $P_a$, output $o_a$, consumption $k_a$, yield $y_a$, and a construction flag. It is legal if $P_a\subseteq C_t$ and $r_t\geq k_a$ componentwise. The next state is
 
 $$
 (C_{t+1},r_{t+1})=(C_t\cup\{o_a\},r_t-k_a+y_a).
@@ -22,7 +22,7 @@ $$
 \mathcal R_E(s,H)=\{g\in\mathcal G:\exists\text{ legal history in }E,\exists t\le H,\ g(s_t)=1\}.
 $$
 
-Each goal may have a different witness history. Joint attainment requires one history reaching a state satisfying the conjunction; individual reachability does not imply it. A resource budget of one kit may allow either of two constructions but not both. A closure that ignores stock, time or AND-prerequisites can be incorrect.
+The reference state s, horizon H, fixed registered goals and permission arm E must be stated. Acquisition is an actual state transition on a trajectory; a newly attainable goal under nested permissions is an existential contrast, not necessarily an executed acquisition or creation of a new type. The reachability evaluator uses the full modeled state; this does not imply the controller observes it. Each goal may have a different witness history. Joint attainment requires one history reaching a state satisfying the conjunction; individual reachability does not imply it. A resource budget of one kit may allow either of two constructions but not both. A closure that ignores stock, time or AND-prerequisites can be incorrect.
 
 ## 3.3 Ordinary state-space and Petri-net correspondence
 

@@ -1,0 +1,32 @@
+# R16-Y / S6b — Scoped mathematical corrections and software repair
+
+5 December 2026. **Developer repair and verification only; not independent scientific validation.**
+Source: [merged S6a](https://github.com/ehsanrs2/Foundations-of-Possibility-Dynamics/commit/1ba7e079f6bb064a91026d9cfd4a7bac196e4b84). The original [S6a findings](R16X-S6a-findings.json), archived results, pinned S5 source and H1 draft are not rewritten. This is a successor correction record; completion of each repair is conditional on successful regression and review of the diagnostic report.
+
+| Finding | Implemented correction | Verification / boundary |
+|---|---|---|
+| RT01 | Appendix A.6 distinguishes static path survival from strict regain; one-tick versus two-tick restart example | R7 fixed policy, actual loss, surviving spare and same deadline yield 1 versus 0 in a new developer control |
+| RT02 | Chapter 4.3, Appendix C and glossary specify canonical key, all-path coverage guard and shared protected components | Three feasible supports: two nonempty disjoint footprints give 1; adding a protected-only path makes the whole result undefined. No change to R1 computation |
+| RT03 | B4 prefix replay compares original action ID a.name with disabled IDs; extracted replay helper | Explicit three-tick alias witness and all prefixes of two small worlds, both permission arms, compared with executor pre-observation; history vs belief-DP optimal terminal values; original audit compared with pinned code |
+| RT04 | B7 eligibility is unknown until post-fault snapshot certainly falls inside the cutoff | Test before fault, at fault, between fault and snapshot, at snapshot, at upper bound |
+| RT05 | B7 disallows regain without loss; checks timestamp intervals; distinguishes retrospective log from command prefix | Contradictory recovery, overlap, cutoff and complete follow-up controls; no real evidence admission |
+| RT08 | Chapter 3 names actual held-token goals, scope of state graph, reference state, arm and observer | Editorial scope correction; no new general proof |
+| RT10 | Appendix D requires an outcome defined under both interventions; conditional zero-risk arm is undefined | Editorial distinction from common unconditional outcomes and always-loss stratum; no causal identification |
+
+## B7 successor dry-run contract
+
+The historical synthetic envelope is a **retrospective full trace**, not an authenticated evidence record available as of cutoff. Keep the existing PROFILE identifier to preserve old fixture compatibility, expose CUTOFF_CONTRACT=RETROSPECTIVE_SYNTHETIC_TRACE_REFERENCE_CUTOFF_V2 as an explicit behavior marker. For this dry run, freeze, follow-up and deadline are exact stipulated reference-clock bounds. Each assessor/controller event timestamp has independent worst-case error interval [recorded time minus e, recorded time plus e] for the declared nonnegative e. This is a conservative interval assumption, not calibrated evidence or a stochastic clock model. Require nonoverlapping strictly ordered intervals for before/fault/after/regain; for non-strict controller chronology require the upper end of the earlier interval at most the lower end of the later one. Reject unestablished ordering even if nominal times are ordered.
+
+An endpoint is UNKNOWN_RISK if the latest possible after-snapshot time exceeds cutoff. Once eligibility is certain under this stipulated complete synthetic trace, no-loss is NOT_AT_RISK. Loss with confirmed regain by cutoff is RESTORED; otherwise CENSORED before deadline and NOT_RESTORED at full deadline if no regain. The overlap flag distinguishes a regain interval straddling cutoff from ordinary confirmed non-regain by cutoff: CENSORED is an evidence disposition, not proof the goal was absent at cutoff and not automatically an ordinary right-censored survival-analysis row. Require regain interval entirely within deadline and a true loss. A full record may include later commands and regain; commands_by_cutoff counts only commands certainly within cutoff. Future records do not determine endpoint success or eligibility at cutoff, but global structural inconsistencies anywhere can block the whole retrospective envelope.
+
+This does **not** solve evidence delivery chronology, continuous goal observation, independent clock calibration, full-envelope authentication or attestation. The local checksum still covers only synthetic_payload, not every field; no real record is admitted. No D06 validation is claimed. A real as-of evidence contract must separately verify recorded event time, data availability, identity, clock and completeness; no such verifier is implemented here.
+
+## Diagnostics and limits
+
+The focused regression suite includes nine new tests and existing B4/B7/R1 tests. The old retention test now supplies a consistent no-loss/no-regain record; a separate negative test keeps the previous inconsistent annotation and requires rejection. The S6b workflow runs old B4/B7 audit functions from the pinned pre-repair commit, compares the complete original audit dictionaries to the current ones, and records actual before/after B7 outcomes and the corrected B4 prefix in an artifact. B4's reference still shares _run_one for replies and terminal outcomes, so this is not full implementation or tool independence. The new prefix tests are exact on the chosen finite fixtures, not a proof over all B4 models. No claim is made that every historical result has been revalidated.
+
+Expected B7 boundary changes (not execution evidence until CI passes): CENSORED or NOT_AT_RISK -> UNKNOWN_RISK when cutoff precedes certain post-fault snapshot; NOT_AT_RISK -> blocked for inconsistent regain; RESTORED -> blocked for uncertain order; nominal regain exactly at cutoff -> CENSORED with overlap flag under positive error.
+
+RT06, RT07, RT09 and RT12 remain unresolved scientific limitations. RT11 remains a separate publication/export audit. Historical S5 packet stays frozen to its original v0.3 snapshot; use the successor source revision for corrected content, and prepare a fresh packet at S7, not silently replacing the old one.
+
+H1 remains DRAFT_NOT_PREREGISTERED, R1 predictive and adaptive GOG claims paused, zero confirmatory samples, zero independent field labels, sealed families untouched. Issues #3 and #8–#12 remain open. No external solver, independent review or novel scientific result here. After the repair gate, S6c should evaluate a frozen translation against an actual external standard solver.
