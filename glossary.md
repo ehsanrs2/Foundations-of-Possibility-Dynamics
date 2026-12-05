@@ -13,7 +13,7 @@
 | Strict restoration | Reacquisition of the same actually lost goal on the executed trajectory by the deadline | Conditional on loss; censoring and unknown eligibility separate |
 | GOG | Difference in individually reachable registered goal sets under nested permissions | Descriptive; not backup count, utility or joint attainment |
 | Historical GBR gain | Difference in binary exposed-support pair indicators for baseline-reachable goals | Scope, aliases and deadlines matter |
-| R1 | Scoped physical backup-pair feature | Separate plan feasibility, not joint readiness; missing ontology undefined |
+| R1 | Pair of distinct canonical feasible plan keys with disjoint exposed event footprints | All candidate paths require nonempty exposure; unmapped support rejected; protected mechanisms may be shared; not joint readiness |
 | R10 | Joint pre-event preparation/readiness indicator | Distinct exploratory feature, not R1 |
 | Nonanticipative policy | Action chosen from admitted observation/command history | No future events or privileged evaluator truth |
 | Evidence admission | Explicit check of source, identity, chronology and endpoint eligibility | Not independent authentication by a local hash |
