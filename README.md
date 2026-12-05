@@ -8,6 +8,12 @@
 
 Study how bounded systems generate, lose and rebuild *operationally reachable* capabilities under resource and time constraints. The historical predictive and adaptive-grouping candidates are paused after negative development comparisons. The current book synthesizes established methods, scoped results, limitations and open questions.
 
+## Independent review packet (S5)
+
+[Reviewer guide](research/R16W-S5-review-guide.md) · [Pinned packet metadata](research/R16W-S5-review-packet.json) · [Invitation draft (not sent)](research/R16W-S5-invitation-draft.md) · [Packet build workflow](.github/workflows/review-packet.yml).
+
+The review bundle is generated from the exact merged v0.3 source snapshot and includes HTML, EPUB, source files, blank review form and SHA-256 manifest. No reviewer has been appointed or contacted; independent review remains pending.
+
 ## Version 0.3 revision
 
 [Current book](book/index.md) · [Revision record](research/R16V-S4-book-revision.md) · [Pinned historical v0.2](https://github.com/ehsanrs2/Foundations-of-Possibility-Dynamics/tree/6ef13ee91684dc55f0bd1c33fa5e16c7213968a5/book).
