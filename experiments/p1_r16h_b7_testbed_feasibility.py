@@ -13,6 +13,7 @@ from hashlib import sha256
 import json
 
 PROFILE = "B7_INSTRUMENTED_TESTBED_FEASIBILITY_V1"
+CUTOFF_CONTRACT = "RETROSPECTIVE_SYNTHETIC_TRACE_REFERENCE_CUTOFF_V2"
 REQUIRED_ATTESTATION = (
     "custodian_signature", "trusted_public_key_id",
     "immutable_origin_uri", "independent_verification_report",
@@ -73,9 +74,12 @@ def validate_structure(bundle: dict) -> dict:
                 "SAFETY_OR_AUTHORIZATION_UNDOCUMENTED")
 
         clock = bundle["clock"]
-        require(type(clock["max_error_ms"]) is int and
-                0 <= clock["max_error_ms"] <= 100,
-                "CLOCK_BOUND_NOT_ESTABLISHED")
+        valid_clock = (type(clock["max_error_ms"]) is int and
+                       0 <= clock["max_error_ms"] <= 100)
+        require(valid_clock, "CLOCK_BOUND_NOT_ESTABLISHED")
+        # Freeze, follow-up and deadline are exact stipulated reference
+        # boundaries; recorded assessor/controller event times have +/- error.
+        error = timedelta(milliseconds=clock["max_error_ms"] if valid_clock else 0)
         require(bool(clock["calibration_reference"]),
                 "CLOCK_CALIBRATION_MISSING")
         freeze = _timestamp(bundle["trial"]["prediction_at"])
@@ -88,6 +92,10 @@ def validate_structure(bundle: dict) -> dict:
                 "EVENT_CHRONOLOGY_INVALID")
         require(freeze <= followup <= deadline,
                 "FOLLOWUP_OUT_OF_RANGE")
+        require(freeze < before - error and
+                before + error < fault - error and
+                fault + error < after - error and after + error <= deadline,
+                "EVENT_CHRONOLOGY_UNCERTAIN")
         require(bundle["assessor"]["fault_id"] ==
                 bundle["trial"]["injected_fault_id"],
                 "PHYSICAL_FAULT_LINK_NOT_DOCUMENTED")
@@ -98,20 +106,37 @@ def validate_structure(bundle: dict) -> dict:
         if regained is not None:
             reg = _timestamp(regained)
             require(after < reg <= deadline, "RECOVERY_CLOCK_INVALID")
+            require(after + error < reg - error and reg + error <= deadline,
+                    "RECOVERY_CHRONOLOGY_UNCERTAIN")
+            require(bundle["assessor"]["held_before"] is True and
+                    bundle["assessor"]["held_after"] is False,
+                    "REGAIN_WITHOUT_ACTUAL_LOSS")
         else:
             reg = None
 
         logs = bundle["controller"]["actions"]
         require(type(logs) is list and bool(logs),
                 "ACTION_LOG_MISSING")
-        previous = freeze
+        previous = None
+        commands_by_cutoff = 0
         for action in logs:
             sensed = _timestamp(action["observed_at"])
             delivered = _timestamp(action["delivered_at"])
             commanded = _timestamp(action["command_at"])
             require(freeze <= sensed <= delivered <= commanded <= deadline,
                     "ACTION_USES_UNAVAILABLE_OBSERVATION")
-            require(previous <= commanded, "ACTION_LOG_NONMONOTONIC")
+            require(previous is None or previous <= commanded,
+                    "ACTION_LOG_NONMONOTONIC")
+            require(freeze <= sensed - error and
+                    sensed + error <= delivered - error and
+                    delivered + error <= commanded - error and
+                    commanded + error <= deadline and
+                    (previous is None or previous + error <= commanded - error),
+                    "ACTION_CHRONOLOGY_UNCERTAIN")
+            # The input is a retrospective trace, not an as-of evidence
+            # envelope. Later/ambiguous commands never count as by-cutoff.
+            if commanded + error <= followup:
+                commands_by_cutoff += 1
             require(action["command"] in VALID_COMMANDS,
                     "UNKNOWN_COMMAND_OR_UNDECLARED_ACTION")
             require(type(action["received_goal"]) is bool,
@@ -133,11 +158,13 @@ def validate_structure(bundle: dict) -> dict:
         # STRUCTURAL DRY RUN, never treated as real independent fact.
         actual_loss = (bundle["assessor"]["held_before"] is True and
                        bundle["assessor"]["held_after"] is False)
-        if followup < fault:
+        # Eligibility needs the post-fault snapshot to be certainly within
+        # the reference cutoff, not just the occurrence of the fault.
+        if after + error > followup:
             endpoint = "UNKNOWN_RISK"
         elif not actual_loss:
             endpoint = "NOT_AT_RISK"
-        elif reg is not None and reg <= followup:
+        elif reg is not None and reg + error <= followup:
             endpoint = "RESTORED"
         elif followup < deadline:
             endpoint = "CENSORED"
@@ -162,6 +189,8 @@ def validate_structure(bundle: dict) -> dict:
         "H1_confirmatory_samples": 0,
         "H1_status": "DRAFT_NOT_PREREGISTERED",
         "local_checksum_is_independent_signature": False,
+        "cutoff_contract": CUTOFF_CONTRACT,
+        "commands_by_cutoff": commands_by_cutoff if not errors else None,
     }
 
 
