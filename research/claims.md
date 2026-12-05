@@ -208,3 +208,8 @@ C-084: S4 rewrites all ten chapters around scoped operational attainability, est
 ## S5 — independent review preparation (2026-11-29)
 
 C-085: S5 provides a reviewer guide, pinned v0.3 source snapshot, blank S3 review form, unsent invitation draft and a review-packet builder with byte-integrity checks. The snapshot's successful book CI is recorded separately from newly generated reading copies. **Status: review preparation only, no reviewer appointed or contacted, no independent judgment, new experiment or scientific promotion.** The original H1, sealed families and six open scientific issues remain unchanged. See [review guide](R16W-S5-review-guide.md) and [packet metadata](R16W-S5-review-packet.json).
+
+
+## S6b — scoped corrections (2026-12-05)
+
+C-086: S6b addresses RT01–RT05, RT08 and RT10 with text corrections, original-ID B4 prefix replay, conservative B7 retrospective cutoff and interval checks, and targeted developer regressions. Historical S6a findings and S5 packet stay pinned; the successor [repair record](R16Y-S6b-repair.md) specifies tests and remaining limitations. The dedicated workflow compares pinned original B4/B7 diagnostics and archives actual boundary changes. **Status: scoped developer repair, subject to regression verification; no independent scientific validation, causal identification or external solver execution.** RT06/07/09/11/12 remain open; no H1 promotion or sealed access.
