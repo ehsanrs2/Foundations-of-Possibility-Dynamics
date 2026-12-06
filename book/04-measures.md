@@ -22,7 +22,7 @@ Under unchanged exposure and nested feasible plan sets, each difference is zero 
 
 ## 4.3 Scoped physical R1 and joint R10 readiness
 
-R1 is the later scoped pair candidate under a declared physical event ontology: distinct physical mechanisms, separate individual plan feasibility and nonempty disjoint exposed event footprints. Insufficient coverage is undefined rather than zero. Protected dependencies require justification. A model label is not independently authenticated physical identity. See [Appendix C](../appendices/C-fault-event-ontology.md).
+R1 is the later scoped pair candidate under a declared physical event ontology. Each individually feasible plan has canonical key K=(goal, set of physical mechanism IDs, duration, cost) and the union of its declared exposed event IDs as its footprint. After normalization, an empty plan set yields zero; any unmapped support is rejected; if any feasible normalized path has an empty exposed footprint, the whole assessment is undefined (INSUFFICIENT_FAULT_COVERAGE), even if two other paths have disjoint footprints. Otherwise the indicator is one exactly when two different canonical keys have disjoint exposed event footprints. Shared protected mechanisms are allowed; distinct keys do not imply disjoint physical mechanism sets. Protected dependencies require justification. A model label is not independently authenticated physical identity. See [Appendix C](../appendices/C-fault-event-ontology.md).
 
 A disjoint pair of nonempty event footprints requires a minimum hitting set of size at least two. The reverse fails: footprints {a,b}, {b,c}, {a,c} have hitting-set size two but no disjoint pair. The distinction between packing and transversal size is familiar combinatorics.
 

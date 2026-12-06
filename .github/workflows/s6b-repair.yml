@@ -1,0 +1,50 @@
+name: S6b scoped repair regressions
+on:
+  pull_request:
+    paths:
+      - 'research/R16Y-S6b-*'
+      - 'experiments/p1_r16y_s6b_repair_audit.py'
+      - 'experiments/p1_r16e_b4_hidden_fault_policy.py'
+      - 'experiments/p1_r16h_b7_testbed_feasibility.py'
+      - 'tests/test_p1_r16y_s6b_repair.py'
+      - '.github/workflows/s6b-repair.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'research/R16Y-S6b-*'
+      - 'experiments/p1_r16y_s6b_repair_audit.py'
+      - 'experiments/p1_r16e_b4_hidden_fault_policy.py'
+      - 'experiments/p1_r16h_b7_testbed_feasibility.py'
+      - 'tests/test_p1_r16y_s6b_repair.py'
+      - '.github/workflows/s6b-repair.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regressions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Focused developer regressions
+        run: |
+          python -m unittest -v tests.test_p1_r16y_s6b_repair tests.test_p1_r16e_b4_hidden_fault_policy tests.test_p1_r16h_b7_testbed_feasibility tests.test_fault_ontology_r1
+      - name: Replay pinned historical diagnostics and archive changed boundaries
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m experiments.p1_r16y_s6b_repair_audit | tee s6b-repair-audit.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: s6b-repair-audit
+          path: s6b-repair-audit.json
+          if-no-files-found: error
+      - name: Full developer regression
+        run: python -m unittest discover -s tests -v
+      - name: Manuscript integrity
+        run: python scripts/check_book.py

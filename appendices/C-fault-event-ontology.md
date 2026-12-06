@@ -19,7 +19,7 @@ K(p)=(g(p),\{m(x):x\in S(p)\}, t(p),c(p)),
 \qquad D_F(p)=\bigcup_{x\in S(p)} E(x).
 \]
 
-Here t and c are *G1-model* sequential duration and cost. Equal canonical keys are duplicate **descriptions in this restricted grammar**, not a proof of full behavioral equivalence. Different cost/time schedules can still use the same vulnerable assets.
+Here t and c are *G1-model* sequential duration and cost. Equal canonical keys are duplicate **descriptions in this restricted grammar**, not a proof of full behavioral equivalence. Distinct keys need not have disjoint mechanism sets: shared explicitly protected mechanisms are allowed; event-footprint disjointness is the test. The global nonempty-exposure guard below applies even if some other pair of paths has disjoint nonempty footprints. Different cost/time schedules can still use the same vulnerable assets.
 
 The guarded binary pair condition is
 

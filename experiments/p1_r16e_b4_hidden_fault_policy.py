@@ -277,6 +277,45 @@ def belief_dp_value(world: World, goal: str, *,
     return solve(0, start)
 
 
+def _history_pre_snapshot(world: World, i: int, word: Word,
+                          visible: Mapping[str, str],
+                          actions: Mapping[str, Action],
+                          construction: bool) -> Snapshot:
+    """Replay the prefix independently using original action IDs.
+
+    Return the visible state before the next command (after its boundary
+    fault, if any). Canonical commands are interface labels, not fault IDs.
+    """
+    tick = len(word)
+    held = set(world.base.initial)
+    inventory = dict(zip(world.base.resources, world.base.stock))
+    banned: set[str] = set()
+    sc = world.scenarios[i]
+    for past_tick, past_cmd in enumerate(word):
+        if past_tick == sc.fault.tick:
+            held.difference_update(sc.fault.remove)
+            for k, key in enumerate(world.base.resources):
+                inventory[key] = max(0, inventory[key] - sc.fault.destroy[k])
+            banned.update(sc.fault.disable)
+        if past_cmd != WAIT:
+            a = actions[past_cmd]
+            if (a.name not in banned and
+                    (construction or not a.generative) and
+                    a.requires <= held and
+                    all(inventory[key] >= need for key, need in
+                        zip(world.base.resources, a.consumes))):
+                held.add(a.produces)
+                for k, key in enumerate(world.base.resources):
+                    inventory[key] += a.yields[k] - a.consumes[k]
+    if tick == sc.fault.tick:
+        held.difference_update(sc.fault.remove)
+        for k, key in enumerate(world.base.resources):
+            inventory[key] = max(0, inventory[key] - sc.fault.destroy[k])
+    return (tuple(sorted(label for key, label in visible.items()
+                         if key in held)),
+            tuple(inventory[key] for key in world.base.resources))
+
+
 def history_oracle_value(world: World, goal: str, *,
                          construction: bool = False,
                          visible_aliases: Mapping[str, str] | None = None,
@@ -306,35 +345,7 @@ def history_oracle_value(world: World, goal: str, *,
         for i, word in histories:
             if len(word) != tick:
                 raise AssertionError("oracle chronology mismatch")
-            # Reconstruct state *before* current fault, independently using
-            # a plain per-scenario history. No hidden event is an observation.
-            held = set(world.base.initial)
-            inventory = dict(zip(world.base.resources, world.base.stock))
-            banned: set[str] = set()
-            sc = world.scenarios[i]
-            for past_tick, past_cmd in enumerate(word):
-                if past_tick == sc.fault.tick:
-                    held.difference_update(sc.fault.remove)
-                    for k, key in enumerate(world.base.resources):
-                        inventory[key] = max(0, inventory[key] - sc.fault.destroy[k])
-                    banned.update(sc.fault.disable)
-                if past_cmd != WAIT:
-                    a = actions[past_cmd]
-                    if (past_cmd not in banned and
-                            (construction or not a.generative) and
-                            a.requires <= held and
-                            all(inventory[key] >= need for key, need in
-                                zip(world.base.resources, a.consumes))):
-                        held.add(a.produces)
-                        for k, key in enumerate(world.base.resources):
-                            inventory[key] += a.yields[k] - a.consumes[k]
-            if tick == sc.fault.tick:
-                held.difference_update(sc.fault.remove)
-                for k, key in enumerate(world.base.resources):
-                    inventory[key] = max(0, inventory[key] - sc.fault.destroy[k])
-            pre = (tuple(sorted(label for key, label in visible.items()
-                                if key in held)),
-                   tuple(inventory[key] for key in world.base.resources))
+            pre = _history_pre_snapshot(world, i, word, visible, actions, construction)
             groups[pre].append((i, word))
         total = Fraction()
         for subset in groups.values():
