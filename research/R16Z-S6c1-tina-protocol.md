@@ -22,3 +22,8 @@ From the repository root, with the branch containing these files checked out:
     uv run python -m experiments.p1_r16z_s6c1_tina --tina tina --output "$(mktemp -d)/results"
 
 If tina is not on PATH, use its actual executable path (not the illustrative placeholder /absolute/path/to/tina). Output directory must not already exist. Preserve output and report on failure; version/installation or output-format incompatibilities are blockers, not counterexamples to the mathematics. The local offline ZIP previously passed five contract tests; the sixth test and external execution remain subject to verification. No H1 registration, field labels or sealed-family access. RT09 remains open until actual external evidence is reviewed.
+
+
+## Subsequent execution record (2026-12-06)
+
+The owner subsequently reported a successful real TINA run, with six focused tests and all 22 arms matching. See [results](R16Z-S6c1-tina-results.md) and [summary](R16Z-S6c1-tina-owner-run-20261206.json). The original protocol above preserves the pre-execution scope and acceptance conditions; this update does not claim independent replication.
