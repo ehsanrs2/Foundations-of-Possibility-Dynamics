@@ -105,12 +105,28 @@ def _scenario_distribution(case: Case) -> list[tuple[int, Fraction]]:
     return [(0, case.fault_probability), (1, 1 - case.fault_probability)]
 
 
+def delivered_sample(lag: int, tick: int, current: bool,
+                     history: tuple[bool, ...]) -> bool | None:
+    """Only a sample whose delivery time has arrived is visible to policy."""
+    if tick < lag:
+        return None
+    if lag == 0:
+        return current
+    index = tick - lag
+    return history[index] if 0 <= index < len(history) else None
+
+
+def policy_repairs(delivered: bool | None) -> bool:
+    """The fixed B6 controller repairs only on an explicit absent report."""
+    return delivered is False
+
+
 def _phase0_branches(case: Case) -> list[str | None]:
     branches = []
     for scenario, p_scenario in _scenario_distribution(case):
         for report in (0, 1):
             p_report = case.sensitivity if report else 1 - case.sensitivity
-            repair = case.lag == 0 and report == 0
+            repair = policy_repairs(delivered_sample(case.lag, 0, bool(report), ()))
             branches.append(_branch(
                 p_scenario * p_report,
                 {"phase": 1, "scenario": scenario, "sample0": report,
@@ -126,8 +142,8 @@ def _phase1_branches(case: Case, scenario: int, sample0: int,
     branches = []
     for report in (0, 1):
         p_report = p_report_present if report else 1 - p_report_present
-        repair = (report == 0 if case.lag == 0 else
-                  sample0 == 0 if case.lag == 1 else False)
+        repair = policy_repairs(delivered_sample(
+            case.lag, 1, bool(report), (bool(sample0),)))
         success = repair and kit == 1
         service_after = 1 if success else (0 if scenario == 0 else 1)
         branches.append(_branch(
@@ -157,14 +173,12 @@ def _phase2_states():
 def _phase2_branches(case: Case, state: tuple[int, ...]) -> list[str | None]:
     service, kit, sample0, sample1, lost, regained, regain_tick = state
     p_report_present = case.sensitivity if service else 1 - case.specificity
-    delivered = (None if case.lag > 2 else
-                 sample0 if case.lag == 2 else
-                 sample1 if case.lag == 1 else None)
     branches = []
     for report in (0, 1):
         p_report = p_report_present if report else 1 - p_report_present
-        delivered_now = report if case.lag == 0 else delivered
-        repair = delivered_now == 0
+        delivered_now = delivered_sample(
+            case.lag, 2, bool(report), (bool(sample0), bool(sample1)))
+        repair = policy_repairs(delivered_now)
         success = repair and kit == 1
         service_after = 1 if success else service
         if regained:
