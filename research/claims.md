@@ -221,3 +221,8 @@ C-087: The owner-reported TINA run on the frozen 11-case, 22-arm deterministic G
 
 
 C-088: The owner-supplied original S6c.1 output archive was inspected directly. All 44 NET/AUT hashes matched its report; a separate marking replay checked graph closure, enabled transition sets, decoded successors and probe results for all 22 finite graphs (116 states, 149 edges). Seven focused tests were reported passing by the owner. See [raw audit metadata](R16Z-S6c1-tina-raw-audit-20261206.json) and [results](R16Z-S6c1-tina-results.md). **Status: scoped raw-artifact verification; no fresh TINA run in the reviewing environment, independent binary authentication, peer review or empirical validation.** Original archive retained separately, RT09 remains partly unresolved, H1 and sealed families unchanged.
+
+
+## S6c.2 — PRISM DTMC protocol (2026-12-08)
+
+C-089: A nine-configuration, fixed-policy B6 DTMC exporter and exact rational reference have been prepared for external PRISM 4.12 conformance. The protocol specifies 81 property checks, actual-loss and same-history-regain monitors, zero-loss denominator handling, and UNKNOWN_RISK/CENSORED cutoffs. Offline tests compare a separately written exact enumerator to B6 and audit generated probability distributions. **Status: PREPARED_EXTERNAL_RUN_PENDING. No PRISM execution or probability-model conformance is claimed yet.** This is synthetic developer verification only; no H1 registration, confirmatory samples, field labels, sealed access, causal inference or scientific novelty. See [S6c.2 protocol](R16Z-S6c2-prism-protocol.md).
