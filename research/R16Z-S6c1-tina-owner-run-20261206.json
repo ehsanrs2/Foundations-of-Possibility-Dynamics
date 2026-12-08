@@ -1,0 +1,480 @@
+{
+  "schema": "R16Z_S6C1_OWNER_REPORTED_RUN_V1",
+  "date": "2026-12-06",
+  "classification": "DEVELOPER_EXTERNAL_SOLVER_CONFORMANCE_ONLY",
+  "provenance": "Owner-provided terminal transcript; JSON parsed and checked in chat. Branch checkout logged; git rev-parse not supplied. Reference branch head observed via GitHub: 249d55869fa31dad9a526d7e78bb745f375372f8. Raw NET/AUT files and executable not independently inspected. Summary omits local absolute paths.",
+  "transcript_sha256": "5699a42f6cb22a4f2e3bab6ef826987f419b6748fe4386692793ed62002045f4",
+  "reference_head": "249d55869fa31dad9a526d7e78bb745f375372f8",
+  "reported_status": "PASS_SCOPED_CONFORMANCE",
+  "reported_external_solver_executed": true,
+  "solver": "TINA",
+  "version_directory": "tina-4.0.0",
+  "version_output_verified": false,
+  "binary_sha256": "2aba7983b28e578903b2e9ac9d98aa985d2fa221c8cee72f2aa6cfd1e2e2a962",
+  "args": [
+    "-R",
+    "-s",
+    "0",
+    "-aut",
+    "-sp",
+    "0",
+    "-tp",
+    "1",
+    "-wp",
+    "0"
+  ],
+  "offline_tests_passed": 6,
+  "arms_matched": 22,
+  "states_sum": 116,
+  "edges_sum": 149,
+  "raw_artifacts_archived": false,
+  "independent_review_completed": false,
+  "H1_confirmatory_samples": 0,
+  "field_labels": 0,
+  "sealed_families_accessed": false,
+  "cases": [
+    {
+      "name": "construction",
+      "GOG": 2,
+      "arms": {
+        "ordinary": {
+          "hand_expected": {},
+          "G2": {},
+          "TINA": {},
+          "TINA_goal_ticks": {},
+          "states": 3,
+          "edges": 2,
+          "net_sha256": "1ddb3adcc54c4d216284f2e05c328c65e61d59f3910c2ca7a395399cafb1e0c5",
+          "aut_sha256": "f4bf4b41ae1f3e89966bc40da58b72bce1220fcb8582d26192346e634acfa838",
+          "elapsed_seconds": 0.0009688909995020367
+        },
+        "constructive": {
+          "hand_expected": {
+            "bridge": 1,
+            "service": 2
+          },
+          "G2": {
+            "bridge": 1,
+            "service": 2
+          },
+          "TINA": {
+            "bridge": 1,
+            "service": 2
+          },
+          "TINA_goal_ticks": {
+            "bridge": [
+              1,
+              2
+            ],
+            "service": [
+              2
+            ]
+          },
+          "states": 6,
+          "edges": 10,
+          "net_sha256": "35257ff57dfbbab04c0a7d2236ccb4469903931401cdafd25f9fee9a2981ba99",
+          "aut_sha256": "d74f99eb849d5c38bec56fa2fa8cb0bed2f75107d233ccb31ef374e3f6deecff",
+          "elapsed_seconds": 0.001114994000090519
+        }
+      }
+    },
+    {
+      "name": "deadline",
+      "GOG": 1,
+      "arms": {
+        "ordinary": {
+          "hand_expected": {},
+          "G2": {},
+          "TINA": {},
+          "TINA_goal_ticks": {},
+          "states": 2,
+          "edges": 1,
+          "net_sha256": "4746113eae26f49da2a33c57a5746d134e047c110fbc2af351db6c6d8351e550",
+          "aut_sha256": "a121667311a071679a400a191abda2d40019ed209a902c6c78e0d4436f6f8aa4",
+          "elapsed_seconds": 0.0008039070016820915
+        },
+        "constructive": {
+          "hand_expected": {
+            "bridge": 1
+          },
+          "G2": {
+            "bridge": 1
+          },
+          "TINA": {
+            "bridge": 1
+          },
+          "TINA_goal_ticks": {
+            "bridge": [
+              1
+            ]
+          },
+          "states": 3,
+          "edges": 3,
+          "net_sha256": "9766e3a86f4264dbce3c81ab23d5d041fe720f13c8f501200f92df9be091a649",
+          "aut_sha256": "50d25e1eb3d57637c11ea06b8e7f8d82cc1803edd15288adc3c730ca6a90b473",
+          "elapsed_seconds": 0.0011259880011493806
+        }
+      }
+    },
+    {
+      "name": "stock_zero",
+      "GOG": 0,
+      "arms": {
+        "ordinary": {
+          "hand_expected": {},
+          "G2": {},
+          "TINA": {},
+          "TINA_goal_ticks": {},
+          "states": 4,
+          "edges": 3,
+          "net_sha256": "2f56ee6dcdd8cf1cb01a10e56f2b56682f3634b88835c187b0697ae3e43c2015",
+          "aut_sha256": "1fa0064e8d3a442e2a3d2445d9ad46a18e6108673a18270051383afcb024f70c",
+          "elapsed_seconds": 0.0012058230022375938
+        },
+        "constructive": {
+          "hand_expected": {},
+          "G2": {},
+          "TINA": {},
+          "TINA_goal_ticks": {},
+          "states": 4,
+          "edges": 3,
+          "net_sha256": "08e613994bff21f32ed0e9e1886d3e476213f6ef1a94a80d813c9b8a7a89068b",
+          "aut_sha256": "1fa0064e8d3a442e2a3d2445d9ad46a18e6108673a18270051383afcb024f70c",
+          "elapsed_seconds": 0.0012246379992575385
+        }
+      }
+    },
+    {
+      "name": "already_held",
+      "GOG": 0,
+      "arms": {
+        "ordinary": {
+          "hand_expected": {
+            "service": 0
+          },
+          "G2": {
+            "service": 0
+          },
+          "TINA": {
+            "service": 0
+          },
+          "TINA_goal_ticks": {
+            "service": [
+              0
+            ]
+          },
+          "states": 1,
+          "edges": 1,
+          "net_sha256": "29e57979183b3eb4fc37c34afb96ce3f551d3b60264918c4553b862857dee222",
+          "aut_sha256": "85962c6964b124752de49510392539997571c296f4787765fa7676f91d749e71",
+          "elapsed_seconds": 0.0010760670011222828
+        },
+        "constructive": {
+          "hand_expected": {
+            "service": 0
+          },
+          "G2": {
+            "service": 0
+          },
+          "TINA": {
+            "service": 0
+          },
+          "TINA_goal_ticks": {
+            "service": [
+              0
+            ]
+          },
+          "states": 1,
+          "edges": 1,
+          "net_sha256": "29e57979183b3eb4fc37c34afb96ce3f551d3b60264918c4553b862857dee222",
+          "aut_sha256": "85962c6964b124752de49510392539997571c296f4787765fa7676f91d749e71",
+          "elapsed_seconds": 0.0009517399994365405
+        }
+      }
+    },
+    {
+      "name": "backup_only",
+      "GOG": 0,
+      "arms": {
+        "ordinary": {
+          "hand_expected": {
+            "service": 1
+          },
+          "G2": {
+            "service": 1
+          },
+          "TINA": {
+            "service": 1
+          },
+          "TINA_goal_ticks": {
+            "service": [
+              1,
+              2
+            ]
+          },
+          "states": 5,
+          "edges": 8,
+          "net_sha256": "0cfed976602c2cae9e96a12ebc241becba1d379fd745c935ea703f0304c67bb2",
+          "aut_sha256": "1e6db0a4c778719ab3bb484e2b0a2ed6beb6e25d25bd779fe832c8f2c8648d10",
+          "elapsed_seconds": 0.0011647989995253738
+        },
+        "constructive": {
+          "hand_expected": {
+            "service": 1
+          },
+          "G2": {
+            "service": 1
+          },
+          "TINA": {
+            "service": 1
+          },
+          "TINA_goal_ticks": {
+            "service": [
+              1,
+              2
+            ]
+          },
+          "states": 8,
+          "edges": 15,
+          "net_sha256": "2133004527cc2aa4ec2dea431fedb238140ca635d2dc78433be502f30e22f99e",
+          "aut_sha256": "36d3d7a34f64c8cec9bbcbf8ba1514319306c42de159c390e92621c2949ebfec",
+          "elapsed_seconds": 0.000848769999720389
+        }
+      }
+    },
+    {
+      "name": "individual_not_joint",
+      "GOG": 2,
+      "arms": {
+        "ordinary": {
+          "hand_expected": {},
+          "G2": {},
+          "TINA": {},
+          "TINA_goal_ticks": {},
+          "states": 3,
+          "edges": 2,
+          "net_sha256": "3dcffc79da476c594bd83969e441b6b53bf979f0592e5e882c42b6dae63e306a",
+          "aut_sha256": "f4bf4b41ae1f3e89966bc40da58b72bce1220fcb8582d26192346e634acfa838",
+          "elapsed_seconds": 0.0007030870001472067
+        },
+        "constructive": {
+          "hand_expected": {
+            "a": 1,
+            "b": 1
+          },
+          "G2": {
+            "a": 1,
+            "b": 1
+          },
+          "TINA": {
+            "a": 1,
+            "b": 1
+          },
+          "TINA_goal_ticks": {
+            "a": [
+              1,
+              2
+            ],
+            "b": [
+              1,
+              2
+            ]
+          },
+          "states": 7,
+          "edges": 12,
+          "net_sha256": "9b727cba32dd780fdd63bd50a81e4e79721600ed7253aaccb85718ed7c36e8f3",
+          "aut_sha256": "73af99fd4f4bfc677d37cfc686a8797eb65f8621cabe58079ea53493fdd2440d",
+          "elapsed_seconds": 0.0011939750002056826
+        }
+      }
+    },
+    {
+      "name": "held_output_yield",
+      "GOG": 0,
+      "arms": {
+        "ordinary": {
+          "hand_expected": {
+            "service": 3
+          },
+          "G2": {
+            "service": 3
+          },
+          "TINA": {
+            "service": 3
+          },
+          "TINA_goal_ticks": {
+            "service": [
+              3
+            ]
+          },
+          "states": 11,
+          "edges": 14,
+          "net_sha256": "51dcf232bccde2d18fbd876be3e90286045840996bde1fdd5bd894d3828c328c",
+          "aut_sha256": "804d96e13cfc9438b52d0b4bdff6c8ace4241415f6b3fc483fed4bbfdc0af875",
+          "elapsed_seconds": 0.0011225309972360265
+        },
+        "constructive": {
+          "hand_expected": {
+            "service": 3
+          },
+          "G2": {
+            "service": 3
+          },
+          "TINA": {
+            "service": 3
+          },
+          "TINA_goal_ticks": {
+            "service": [
+              3
+            ]
+          },
+          "states": 11,
+          "edges": 14,
+          "net_sha256": "51dcf232bccde2d18fbd876be3e90286045840996bde1fdd5bd894d3828c328c",
+          "aut_sha256": "804d96e13cfc9438b52d0b4bdff6c8ace4241415f6b3fc483fed4bbfdc0af875",
+          "elapsed_seconds": 0.0011349999986123294
+        }
+      }
+    },
+    {
+      "name": "absent_then_held_yield",
+      "GOG": 2,
+      "arms": {
+        "ordinary": {
+          "hand_expected": {},
+          "G2": {},
+          "TINA": {},
+          "TINA_goal_ticks": {},
+          "states": 4,
+          "edges": 3,
+          "net_sha256": "4eb2ff5a6beea43740d247a6d59357ffbd1d5dba6c0fa81fd26fff87526f2e03",
+          "aut_sha256": "1fa0064e8d3a442e2a3d2445d9ad46a18e6108673a18270051383afcb024f70c",
+          "elapsed_seconds": 0.0010705459972086828
+        },
+        "constructive": {
+          "hand_expected": {
+            "buffer": 1,
+            "service": 3
+          },
+          "G2": {
+            "buffer": 1,
+            "service": 3
+          },
+          "TINA": {
+            "buffer": 1,
+            "service": 3
+          },
+          "TINA_goal_ticks": {
+            "buffer": [
+              1,
+              2,
+              3
+            ],
+            "service": [
+              3
+            ]
+          },
+          "states": 11,
+          "edges": 21,
+          "net_sha256": "d1f12849bdd8227421043ea1ba04a46196d0f921db0964b5eef1459f0719a514",
+          "aut_sha256": "e018db4314978298274589104a0c07e5aaae6a84956df925a9a952d2ebbad95b",
+          "elapsed_seconds": 0.001147978000517469
+        }
+      }
+    },
+    {
+      "name": "two_resources_and_and",
+      "GOG": 1,
+      "arms": {
+        "ordinary": {
+          "hand_expected": {},
+          "G2": {},
+          "TINA": {},
+          "TINA_goal_ticks": {},
+          "states": 7,
+          "edges": 8,
+          "net_sha256": "f0a2f921f55341b163af550d7f011055a49d7cedaeb5cc3a9af0e1b9a880fd46",
+          "aut_sha256": "9f7e93333b4237ff7c7b06343ead033ade078ce774dbefc4dd4f993bdb7aae80",
+          "elapsed_seconds": 0.0012387880015012342
+        },
+        "constructive": {
+          "hand_expected": {
+            "service": 3
+          },
+          "G2": {
+            "service": 3
+          },
+          "TINA": {
+            "service": 3
+          },
+          "TINA_goal_ticks": {
+            "service": [
+              3
+            ]
+          },
+          "states": 13,
+          "edges": 20,
+          "net_sha256": "f3823f2beec35f0c98b810c9d4b5a45bfe3d08244c333f83b08219b1c2e90fe4",
+          "aut_sha256": "7c2e5aabc8873928f58cfc9c35add5e820fa6417fa44f041ee7dcf7e7e54565b",
+          "elapsed_seconds": 0.001260493001609575
+        }
+      }
+    },
+    {
+      "name": "weighted_consumption",
+      "GOG": 0,
+      "arms": {
+        "ordinary": {
+          "hand_expected": {},
+          "G2": {},
+          "TINA": {},
+          "TINA_goal_ticks": {},
+          "states": 3,
+          "edges": 2,
+          "net_sha256": "1851f17f95d4376bbb69126b5642885db1bd2e7410615aec5a183d238a9ed83d",
+          "aut_sha256": "f4bf4b41ae1f3e89966bc40da58b72bce1220fcb8582d26192346e634acfa838",
+          "elapsed_seconds": 0.001061800001480151
+        },
+        "constructive": {
+          "hand_expected": {},
+          "G2": {},
+          "TINA": {},
+          "TINA_goal_ticks": {},
+          "states": 3,
+          "edges": 2,
+          "net_sha256": "1851f17f95d4376bbb69126b5642885db1bd2e7410615aec5a183d238a9ed83d",
+          "aut_sha256": "f4bf4b41ae1f3e89966bc40da58b72bce1220fcb8582d26192346e634acfa838",
+          "elapsed_seconds": 0.00109734499710612
+        }
+      }
+    },
+    {
+      "name": "output_required_but_absent",
+      "GOG": 0,
+      "arms": {
+        "ordinary": {
+          "hand_expected": {},
+          "G2": {},
+          "TINA": {},
+          "TINA_goal_ticks": {},
+          "states": 3,
+          "edges": 2,
+          "net_sha256": "6aa42878bbb9eaed1c5c50e1a464734f199180fbc42d6a66eacc2317c8a86e38",
+          "aut_sha256": "f4bf4b41ae1f3e89966bc40da58b72bce1220fcb8582d26192346e634acfa838",
+          "elapsed_seconds": 0.0010084870009450242
+        },
+        "constructive": {
+          "hand_expected": {},
+          "G2": {},
+          "TINA": {},
+          "TINA_goal_ticks": {},
+          "states": 3,
+          "edges": 2,
+          "net_sha256": "6aa42878bbb9eaed1c5c50e1a464734f199180fbc42d6a66eacc2317c8a86e38",
+          "aut_sha256": "f4bf4b41ae1f3e89966bc40da58b72bce1220fcb8582d26192346e634acfa838",
+          "elapsed_seconds": 0.001065726999513572
+        }
+      }
+    }
+  ]
+}

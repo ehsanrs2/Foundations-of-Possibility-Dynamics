@@ -213,3 +213,11 @@ C-085: S5 provides a reviewer guide, pinned v0.3 source snapshot, blank S3 revie
 ## S6b — scoped corrections (2026-12-05)
 
 C-086: S6b addresses RT01–RT05, RT08 and RT10 with text corrections, original-ID B4 prefix replay, conservative B7 retrospective cutoff and interval checks, and targeted developer regressions. Historical S6a findings and S5 packet stay pinned; the successor [repair record](R16Y-S6b-repair.md) specifies tests and remaining limitations. The dedicated workflow compares pinned original B4/B7 diagnostics and archives actual boundary changes. **Status: scoped developer repair, subject to regression verification; no independent scientific validation, causal identification or external solver execution.** RT06/07/09/11/12 remain open; no H1 promotion or sealed access.
+
+
+## S6c.1 — external deterministic conformance (2026-12-06)
+
+C-087: The owner-reported TINA run on the frozen 11-case, 22-arm deterministic G2 suite agrees with hand expectations and G2 earliest maps and all goal-tick sets. Six focused tests passed locally. The [archived summary](R16Z-S6c1-tina-owner-run-20261206.json) and [interpretation](R16Z-S6c1-tina-results.md) record source and binary provenance limits, per-arm hashes and counts. **Status: scoped external-tool conformance evidence from an owner-provided transcript; raw graph files and binary not independently inspected, no independent replication, novelty, performance, stochastic recovery or empirical claim.** RT09 remains partly unresolved; H1 paused, zero confirmatory and field samples, sealed families untouched.
+
+
+C-088: The owner-supplied original S6c.1 output archive was inspected directly. All 44 NET/AUT hashes matched its report; a separate marking replay checked graph closure, enabled transition sets, decoded successors and probe results for all 22 finite graphs (116 states, 149 edges). Seven focused tests were reported passing by the owner. See [raw audit metadata](R16Z-S6c1-tina-raw-audit-20261206.json) and [results](R16Z-S6c1-tina-results.md). **Status: scoped raw-artifact verification; no fresh TINA run in the reviewing environment, independent binary authentication, peer review or empirical validation.** Original archive retained separately, RT09 remains partly unresolved, H1 and sealed families unchanged.
