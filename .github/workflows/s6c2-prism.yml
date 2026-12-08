@@ -1,0 +1,38 @@
+name: S6c2 PRISM offline DTMC contract
+on:
+  pull_request:
+    paths:
+      - 'experiments/p1_r16z_s6c2_prism.py'
+      - 'tests/test_p1_r16z_s6c2_prism.py'
+      - 'research/R16Z-S6c2-prism-protocol.md'
+      - '.github/workflows/s6c2-prism.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/p1_r16z_s6c2_prism.py'
+      - 'tests/test_p1_r16z_s6c2_prism.py'
+      - 'research/R16Z-S6c2-prism-protocol.md'
+      - '.github/workflows/s6c2-prism.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline-contract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Focused exact reference and exporter tests
+        run: python -m unittest discover -s tests -p test_p1_r16z_s6c2_prism.py -v
+      - name: Prepare frozen DTMC inputs without claiming external execution
+        run: python -m experiments.p1_r16z_s6c2_prism --prepare-only --output s6c2-prism-prepared
+      - uses: actions/upload-artifact@v4
+        with:
+          name: s6c2-prism-prepared-inputs
+          path: s6c2-prism-prepared
+          if-no-files-found: error
+      - name: Manuscript integrity
+        run: python scripts/check_book.py
